@@ -1,0 +1,2994 @@
+[
+  {
+    "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service : 2024-01-01",
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2024-01-01",
+        "endDate": "2024-12-31"
+      }
+    ],
+    "modified": "2026-07-23",
+    "license": null,
+    "description": "The Medicare Durable Medical Equipment, Devices & Supplies by Supplier and Service dataset contains information on usage, payments and submitted charges organized by supplier National Provider Identifier (NPI), Healthcare Common Procedure Coding System (HCPCS) code, and supplier rental indicator.",
+    "landingPage": {
+      "@type": "Document",
+      "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service",
+      "accessURL": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-supplier-and-service"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/1746a83e-bb65-4300-8e02-21edbab77c6b/data-viewer",
+    "files": [
+      {
+        "url": "https://data.cms.gov/sites/default/files/2026-07/9213e585-a53b-4728-bd47-5713c80ab2ba/mup_dme_ry26_p05_v10_dy24_suphpr.csv",
+        "license": "https://www.usa.gov/government-works",
+        "api_id": "1dc6718a-e44b-403a-a735-ce01a6233822",
+        "status": 200,
+        "bytes": "20",
+        "etag": null,
+        "last_modified": "Thu, 16 Jul 2026 15:51:08 GMT",
+        "count": {
+          "found_rows": 440670,
+          "total_rows": 440670
+        },
+        "sample": [
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3808",
+            "HCPCS_Desc": "Wrist hand finger orthosis, rigid without joints, may include soft interface material; straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "69",
+            "Tot_Suplr_Clms": "70",
+            "Tot_Suplr_Srvcs": "74",
+            "Avg_Suplr_Sbmtd_Chrg": "540",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "381.46",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "293.84851351",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "305.33851351"
+          },
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3906",
+            "HCPCS_Desc": "Wrist hand orthosis, without joints, may include soft interface, straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "19",
+            "Tot_Suplr_Clms": "19",
+            "Tot_Suplr_Srvcs": "19",
+            "Avg_Suplr_Sbmtd_Chrg": "548.94736842",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "540.28",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "423.58",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "370.57"
+          }
+        ],
+        "dictionary": {
+          "identifier": "a73de283-60c2-49da-a0c8-c2a0fe41bf57",
+          "data": {
+            "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service Data Dictionary",
+            "fields": [
+              {
+                "name": "Suplr_NPI",
+                "label": "Supplier NPI",
+                "description": "National Provider Identifier (NPI) for the supplying provider on the DMEPOS claim."
+              },
+              {
+                "name": "Suplr_Prvdr_Last_Name_Org",
+                "label": "Supplier Provider Last Name / Organization Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s last name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this is the organization name."
+              },
+              {
+                "name": "Suplr_Prvdr_First_Name",
+                "label": "Supplier Provider First Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s first name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_MI",
+                "label": "Supplier Provider Middle Initial",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s middle initial. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Crdntls",
+                "label": "Supplier Credentials",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), these are the supplier\u2019s credentials. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Ent_Cd",
+                "label": "Supplier Entity Code",
+                "description": "Type of entity reported in NPPES. An entity code of \u2018I\u2019 identifies suppliers registered as individuals and an entity type code of \u2018O\u2019 identifies suppliers registered as organizations."
+              },
+              {
+                "name": "Suplr_Prvdr_St1",
+                "label": "Supplier Provider Street 1",
+                "description": "The first line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_St2",
+                "label": "Supplier Provider Street 2",
+                "description": "The second line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_City",
+                "label": "Supplier Provider City",
+                "description": "The city where the supplier is located, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_State_Abrvtn",
+                "label": "Supplier Provider State",
+                "description": "The state where the supplier is located, as reported in NPPES. The fifty U.S. states and the District of Columbia are reported by the state postal abbreviation. The following values are used for other areas:\n\n'XX' = 'Unknown', 'AA' = 'Armed Forces Central/South America', 'AE' = 'Armed Forces Europe', 'AP' = 'Armed Forces Pacific'\n'AS' = 'American Samoa', 'GU' = 'Guam', 'MP' = 'North Mariana Islands', 'PR' = 'Puerto Rico', 'VI' = 'Virgin Islands'\n'ZZ' = 'Foreign Country'"
+              },
+              {
+                "name": "Suplr_Prvdr_State_FIPS",
+                "label": "Supplier Provider State FIPS Code",
+                "description": "FIPS code for suppliers state."
+              },
+              {
+                "name": "Suplr_Prvdr_Zip5",
+                "label": "Supplier Provider ZIP",
+                "description": "The supplier\u2019s ZIP code, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_CAT",
+                "label": "Supplier Provider RUCA Category",
+                "description": "Urban-rural designation based on RUCA codes."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA",
+                "label": "Supplier Provider RUCA",
+                "description": "Rural-Urban Commuting Area Codes (RUCAs), are a Census tract-based classification scheme that utilizes the standard Bureau of Census Urbanized Area and Urban Cluster definitions in combination with work commuting information to characterize all of the nation's Census tracts regarding their rural and urban status and relationships. The supplier ZIP code was cross walked to the United States Department of Agriculture (USDA) 2010 Rural-Urban Commuting Area Codes (https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes\u2026)."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_Desc",
+                "label": "Supplier Provider RUCA Description",
+                "description": "Description of Rural-Urban Commuting Area (RUCA) Code"
+              },
+              {
+                "name": "Suplr_Prvdr_Cntry",
+                "label": "Supplier Provider Country",
+                "description": "The country where the supplier is located, as reported in NPPES. The country code will be \u2018US\u2019 for any state or U.S. possession."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Cd",
+                "label": "Supplier Provider Specialty Code",
+                "description": "Derived from the Medicare provider/supplier specialty code reported on all of the NPI's Part B non-institutional claims (DMEPOS &amp; non-DMEPOS). For suppliers that have more than one Medicare specialty code reported on their claims, the Medicare specialty code associated with the largest number of services was used. Where a prescriber's NPI did not have associated Part B claims, the taxonomy code associated with the NPI in NPPES was mapped to a Medicare specialty code using an external crosswalk published here: https://data.cms.gov/beta/provider-characteristics/medicare-provider-su\u2026. For any taxonomy codes that could not be mapped to a Medicare specialty code, the taxonomy classification description was used."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Desc",
+                "label": "Supplier Provider Specialty Description",
+                "description": "Description for Rfrg_Prvdr_Spclty_Cd."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Srce",
+                "label": "Supplier Provider Specialty Source",
+                "description": "A variable that indicates the source of the supplier Specialty.  The values are claims-specialty or NPPES-specialty"
+              },
+              {
+                "name": "RBCS_Lvl",
+                "label": "RBCS Level",
+                "description": "High level grouping of the Restructured BETOS Classification System (RBCS) identifier into three groups including Durable Medical Equipment, Prosthetic and Orthotic Devices, and Drugs and Nutritional Products."
+              },
+              {
+                "name": "RBCS_Id",
+                "label": "RBCS ID",
+                "description": "RBCS identifier which is comprised of 6 characters. The first character identifies the category; the second character identifies the subcategory; the third, fourth, and fifth characters identify the family, and the sixth character identifies whether the service is a major procedure."
+              },
+              {
+                "name": "RBCS_Desc",
+                "label": "RBCS Description",
+                "description": "A concatenation of the RBCS category and RBCS subcategory description."
+              },
+              {
+                "name": "HCPCS_CD",
+                "label": "HCPCS Code",
+                "description": "HCPCS code for the specific product or service furnished by the DMEPOS supplier. Beginning with calendar year 2015 data, oral cancer drugs billed by providers using the national drug code (NDC) and previously identified with HCPCS codes beginning with \u2018WW\u2019 have been re-classified to the appropriate corresponding HCPCS code beginning with \u2018J\u2019. For additional information on HCPCS codes, please visit: https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets/Alpha-Numeric-\u2026."
+              },
+              {
+                "name": "HCPCS_Desc",
+                "label": "HCPCS Description",
+                "description": "Description of the HCPCS code for the specific product or service furnished by the DMEPOS supplier."
+              },
+              {
+                "name": "Suplr_Rentl_Ind",
+                "label": "Supplier Rental Indicator",
+                "description": "Identifies whether the DMEPOS product/service submitted on the supplier's claim is rental or non-rental. A value of \u2018Y\u2019 indicates rental. A value of \u2018N\u2019 indicates non-rental. The indicator is derived from either the first or second HCPCS modifier on the supplier\u2019s claim line item having a value of \u2018RR\u2019."
+              },
+              {
+                "name": "Tot_Suplr_Benes",
+                "label": "Number of Supplier Beneficiaries",
+                "description": "Number of beneficiaries associated with the supplier DMEPOS products/services ordered by the supplier. Beneficiary counts fewer than 11 have been suppressed to protect the privacy of Medicare beneficiaries."
+              },
+              {
+                "name": "Tot_Suplr_Clms",
+                "label": "Number of Supplier Claims",
+                "description": "Number of DMEPOS claims submitted by the supplier, reflecting products/services ordered by the supplier. Aggregated records based on Tot_Suplr_Clms fewer than 11 are not included in the data file."
+              },
+              {
+                "name": "Tot_Suplr_Srvcs",
+                "label": "Number of Supplier Services",
+                "description": "Number of DMEPOS products/services rendered by the supplier; note that the metrics used to count the number provided can vary from service to service."
+              },
+              {
+                "name": "Avg_Suplr_Sbmtd_Chrg",
+                "label": "Average Supplier Submitted Charges",
+                "description": "Average of the charges that suppliers submit for DMEPOS products/services. Total submitted charges can be calculated by multiplying the Avg_Suplr_Sbmtd_Chrg byTot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Alowd_Amt",
+                "label": "Average Supplier Medicare Allowed Amount",
+                "description": "Average Medicare allowed amounts for the DMEPOS product/service rendered by suppliers. Medicare allowed amounts includes the amount Medicare pays, the deductible and coinsurance amounts that the beneficiary is responsible for paying, and any amounts that a third party is responsible for paying. Total Medicare allowed amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Alowd_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Pymt_Amt",
+                "label": "Average Supplier Medicare Payment Amount",
+                "description": "Average amount that Medicare paid suppliers after deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service. Total Medicare payment amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Pymt_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Stdzd_Amt",
+                "label": "Average Supplier Medicare Standard Payment Amount",
+                "description": "Average amount that Medicare paid after beneficiary deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service and after standardization of the Medicare payment has been applied. Standardization removes geographic differences in payment rates for individual product/services and makes Medicare payments across geographic areas comparable. Note: This variable is available starting with the calendar year 2014 data."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service : 2023-01-01",
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2023-01-01",
+        "endDate": "2023-12-31"
+      }
+    ],
+    "modified": "2025-09-09",
+    "license": null,
+    "description": "The Medicare Durable Medical Equipment, Devices & Supplies by Supplier and Service dataset contains information on usage, payments and submitted charges organized by supplier National Provider Identifier (NPI), Healthcare Common Procedure Coding System (HCPCS) code, and supplier rental indicator.",
+    "landingPage": {
+      "@type": "Document",
+      "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service",
+      "accessURL": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-supplier-and-service"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/44235fd3-6cf9-487f-928d-12998cd84071/data-viewer",
+    "files": [
+      {
+        "url": "https://data.cms.gov/sites/default/files/2025-06/e6cbcb60-386c-4bac-a30f-f132f7bb7dad/mup_dme_ry25_p05_v10_dy23_suphpr.csv",
+        "license": "https://www.usa.gov/government-works",
+        "api_id": "44235fd3-6cf9-487f-928d-12998cd84071",
+        "status": 200,
+        "bytes": "20",
+        "etag": null,
+        "last_modified": "Fri, 20 Jun 2025 12:52:02 GMT",
+        "count": {
+          "found_rows": 463784,
+          "total_rows": 463784
+        },
+        "sample": [
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3808",
+            "HCPCS_Desc": "Wrist hand finger orthosis, rigid without joints, may include soft interface material; straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "38",
+            "Tot_Suplr_Clms": "39",
+            "Tot_Suplr_Srvcs": "39",
+            "Avg_Suplr_Sbmtd_Chrg": "540",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "371.79",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "289.32025641",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "300.24282051"
+          },
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3906",
+            "HCPCS_Desc": "Wrist hand orthosis, without joints, may include soft interface, straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "27",
+            "Tot_Suplr_Clms": "27",
+            "Tot_Suplr_Srvcs": "28",
+            "Avg_Suplr_Sbmtd_Chrg": "555.17857143",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "528.91",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "414.60321429",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "361.11321429"
+          }
+        ],
+        "dictionary": {
+          "identifier": "a73de283-60c2-49da-a0c8-c2a0fe41bf57",
+          "data": {
+            "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service Data Dictionary",
+            "fields": [
+              {
+                "name": "Suplr_NPI",
+                "label": "Supplier NPI",
+                "description": "National Provider Identifier (NPI) for the supplying provider on the DMEPOS claim."
+              },
+              {
+                "name": "Suplr_Prvdr_Last_Name_Org",
+                "label": "Supplier Provider Last Name / Organization Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s last name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this is the organization name."
+              },
+              {
+                "name": "Suplr_Prvdr_First_Name",
+                "label": "Supplier Provider First Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s first name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_MI",
+                "label": "Supplier Provider Middle Initial",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s middle initial. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Crdntls",
+                "label": "Supplier Credentials",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), these are the supplier\u2019s credentials. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Ent_Cd",
+                "label": "Supplier Entity Code",
+                "description": "Type of entity reported in NPPES. An entity code of \u2018I\u2019 identifies suppliers registered as individuals and an entity type code of \u2018O\u2019 identifies suppliers registered as organizations."
+              },
+              {
+                "name": "Suplr_Prvdr_St1",
+                "label": "Supplier Provider Street 1",
+                "description": "The first line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_St2",
+                "label": "Supplier Provider Street 2",
+                "description": "The second line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_City",
+                "label": "Supplier Provider City",
+                "description": "The city where the supplier is located, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_State_Abrvtn",
+                "label": "Supplier Provider State",
+                "description": "The state where the supplier is located, as reported in NPPES. The fifty U.S. states and the District of Columbia are reported by the state postal abbreviation. The following values are used for other areas:\n\n'XX' = 'Unknown', 'AA' = 'Armed Forces Central/South America', 'AE' = 'Armed Forces Europe', 'AP' = 'Armed Forces Pacific'\n'AS' = 'American Samoa', 'GU' = 'Guam', 'MP' = 'North Mariana Islands', 'PR' = 'Puerto Rico', 'VI' = 'Virgin Islands'\n'ZZ' = 'Foreign Country'"
+              },
+              {
+                "name": "Suplr_Prvdr_State_FIPS",
+                "label": "Supplier Provider State FIPS Code",
+                "description": "FIPS code for suppliers state."
+              },
+              {
+                "name": "Suplr_Prvdr_Zip5",
+                "label": "Supplier Provider ZIP",
+                "description": "The supplier\u2019s ZIP code, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_CAT",
+                "label": "Supplier Provider RUCA Category",
+                "description": "Urban-rural designation based on RUCA codes."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA",
+                "label": "Supplier Provider RUCA",
+                "description": "Rural-Urban Commuting Area Codes (RUCAs), are a Census tract-based classification scheme that utilizes the standard Bureau of Census Urbanized Area and Urban Cluster definitions in combination with work commuting information to characterize all of the nation's Census tracts regarding their rural and urban status and relationships. The supplier ZIP code was cross walked to the United States Department of Agriculture (USDA) 2010 Rural-Urban Commuting Area Codes (https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes\u2026)."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_Desc",
+                "label": "Supplier Provider RUCA Description",
+                "description": "Description of Rural-Urban Commuting Area (RUCA) Code"
+              },
+              {
+                "name": "Suplr_Prvdr_Cntry",
+                "label": "Supplier Provider Country",
+                "description": "The country where the supplier is located, as reported in NPPES. The country code will be \u2018US\u2019 for any state or U.S. possession."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Cd",
+                "label": "Supplier Provider Specialty Code",
+                "description": "Derived from the Medicare provider/supplier specialty code reported on all of the NPI's Part B non-institutional claims (DMEPOS &amp; non-DMEPOS). For suppliers that have more than one Medicare specialty code reported on their claims, the Medicare specialty code associated with the largest number of services was used. Where a prescriber's NPI did not have associated Part B claims, the taxonomy code associated with the NPI in NPPES was mapped to a Medicare specialty code using an external crosswalk published here: https://data.cms.gov/beta/provider-characteristics/medicare-provider-su\u2026. For any taxonomy codes that could not be mapped to a Medicare specialty code, the taxonomy classification description was used."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Desc",
+                "label": "Supplier Provider Specialty Description",
+                "description": "Description for Rfrg_Prvdr_Spclty_Cd."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Srce",
+                "label": "Supplier Provider Specialty Source",
+                "description": "A variable that indicates the source of the supplier Specialty.  The values are claims-specialty or NPPES-specialty"
+              },
+              {
+                "name": "RBCS_Lvl",
+                "label": "RBCS Level",
+                "description": "High level grouping of the Restructured BETOS Classification System (RBCS) identifier into three groups including Durable Medical Equipment, Prosthetic and Orthotic Devices, and Drugs and Nutritional Products."
+              },
+              {
+                "name": "RBCS_Id",
+                "label": "RBCS ID",
+                "description": "RBCS identifier which is comprised of 6 characters. The first character identifies the category; the second character identifies the subcategory; the third, fourth, and fifth characters identify the family, and the sixth character identifies whether the service is a major procedure."
+              },
+              {
+                "name": "RBCS_Desc",
+                "label": "RBCS Description",
+                "description": "A concatenation of the RBCS category and RBCS subcategory description."
+              },
+              {
+                "name": "HCPCS_CD",
+                "label": "HCPCS Code",
+                "description": "HCPCS code for the specific product or service furnished by the DMEPOS supplier. Beginning with calendar year 2015 data, oral cancer drugs billed by providers using the national drug code (NDC) and previously identified with HCPCS codes beginning with \u2018WW\u2019 have been re-classified to the appropriate corresponding HCPCS code beginning with \u2018J\u2019. For additional information on HCPCS codes, please visit: https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets/Alpha-Numeric-\u2026."
+              },
+              {
+                "name": "HCPCS_Desc",
+                "label": "HCPCS Description",
+                "description": "Description of the HCPCS code for the specific product or service furnished by the DMEPOS supplier."
+              },
+              {
+                "name": "Suplr_Rentl_Ind",
+                "label": "Supplier Rental Indicator",
+                "description": "Identifies whether the DMEPOS product/service submitted on the supplier's claim is rental or non-rental. A value of \u2018Y\u2019 indicates rental. A value of \u2018N\u2019 indicates non-rental. The indicator is derived from either the first or second HCPCS modifier on the supplier\u2019s claim line item having a value of \u2018RR\u2019."
+              },
+              {
+                "name": "Tot_Suplr_Benes",
+                "label": "Number of Supplier Beneficiaries",
+                "description": "Number of beneficiaries associated with the supplier DMEPOS products/services ordered by the supplier. Beneficiary counts fewer than 11 have been suppressed to protect the privacy of Medicare beneficiaries."
+              },
+              {
+                "name": "Tot_Suplr_Clms",
+                "label": "Number of Supplier Claims",
+                "description": "Number of DMEPOS claims submitted by the supplier, reflecting products/services ordered by the supplier. Aggregated records based on Tot_Suplr_Clms fewer than 11 are not included in the data file."
+              },
+              {
+                "name": "Tot_Suplr_Srvcs",
+                "label": "Number of Supplier Services",
+                "description": "Number of DMEPOS products/services rendered by the supplier; note that the metrics used to count the number provided can vary from service to service."
+              },
+              {
+                "name": "Avg_Suplr_Sbmtd_Chrg",
+                "label": "Average Supplier Submitted Charges",
+                "description": "Average of the charges that suppliers submit for DMEPOS products/services. Total submitted charges can be calculated by multiplying the Avg_Suplr_Sbmtd_Chrg byTot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Alowd_Amt",
+                "label": "Average Supplier Medicare Allowed Amount",
+                "description": "Average Medicare allowed amounts for the DMEPOS product/service rendered by suppliers. Medicare allowed amounts includes the amount Medicare pays, the deductible and coinsurance amounts that the beneficiary is responsible for paying, and any amounts that a third party is responsible for paying. Total Medicare allowed amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Alowd_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Pymt_Amt",
+                "label": "Average Supplier Medicare Payment Amount",
+                "description": "Average amount that Medicare paid suppliers after deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service. Total Medicare payment amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Pymt_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Stdzd_Amt",
+                "label": "Average Supplier Medicare Standard Payment Amount",
+                "description": "Average amount that Medicare paid after beneficiary deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service and after standardization of the Medicare payment has been applied. Standardization removes geographic differences in payment rates for individual product/services and makes Medicare payments across geographic areas comparable. Note: This variable is available starting with the calendar year 2014 data."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service : 2022-03-26",
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2022-01-01",
+        "endDate": "2022-12-31"
+      }
+    ],
+    "modified": "2025-03-26",
+    "license": null,
+    "description": "The Medicare Durable Medical Equipment, Devices & Supplies by Supplier and Service dataset contains information on usage, payments and submitted charges organized by supplier National Provider Identifier (NPI), Healthcare Common Procedure Coding System (HCPCS) code, and supplier rental indicator.",
+    "landingPage": {
+      "@type": "Document",
+      "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service",
+      "accessURL": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-supplier-and-service"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/dad703df-2e52-4ac6-a26f-51ecbf463d77/data-viewer",
+    "files": [
+      {
+        "url": "https://data.cms.gov/sites/default/files/2025-11/9a07a963-19eb-480c-8052-ba1a24cf489d/mup_dme_ry25_p05_v20_dy22_suphpr.csv",
+        "license": "https://www.usa.gov/government-works",
+        "api_id": "dad703df-2e52-4ac6-a26f-51ecbf463d77",
+        "status": 200,
+        "bytes": "20",
+        "etag": null,
+        "last_modified": "Wed, 12 Nov 2025 12:35:12 GMT",
+        "count": {
+          "found_rows": 482638,
+          "total_rows": 482638
+        },
+        "sample": [
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3808",
+            "HCPCS_Desc": "Wrist hand finger orthosis, rigid without joints, may include soft interface material; straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "62",
+            "Tot_Suplr_Clms": "62",
+            "Tot_Suplr_Srvcs": "65",
+            "Avg_Suplr_Sbmtd_Chrg": "489.23076923",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "342.03",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "269.98707692",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "278.11369231"
+          },
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3906",
+            "HCPCS_Desc": "Wrist hand orthosis, without joints, may include soft interface, straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "31",
+            "Tot_Suplr_Clms": "31",
+            "Tot_Suplr_Srvcs": "32",
+            "Avg_Suplr_Sbmtd_Chrg": "503.5625",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "467.656875",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "363.158125",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "326.5653125"
+          }
+        ],
+        "dictionary": {
+          "identifier": "a73de283-60c2-49da-a0c8-c2a0fe41bf57",
+          "data": {
+            "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service Data Dictionary",
+            "fields": [
+              {
+                "name": "Suplr_NPI",
+                "label": "Supplier NPI",
+                "description": "National Provider Identifier (NPI) for the supplying provider on the DMEPOS claim."
+              },
+              {
+                "name": "Suplr_Prvdr_Last_Name_Org",
+                "label": "Supplier Provider Last Name / Organization Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s last name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this is the organization name."
+              },
+              {
+                "name": "Suplr_Prvdr_First_Name",
+                "label": "Supplier Provider First Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s first name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_MI",
+                "label": "Supplier Provider Middle Initial",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s middle initial. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Crdntls",
+                "label": "Supplier Credentials",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), these are the supplier\u2019s credentials. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Ent_Cd",
+                "label": "Supplier Entity Code",
+                "description": "Type of entity reported in NPPES. An entity code of \u2018I\u2019 identifies suppliers registered as individuals and an entity type code of \u2018O\u2019 identifies suppliers registered as organizations."
+              },
+              {
+                "name": "Suplr_Prvdr_St1",
+                "label": "Supplier Provider Street 1",
+                "description": "The first line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_St2",
+                "label": "Supplier Provider Street 2",
+                "description": "The second line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_City",
+                "label": "Supplier Provider City",
+                "description": "The city where the supplier is located, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_State_Abrvtn",
+                "label": "Supplier Provider State",
+                "description": "The state where the supplier is located, as reported in NPPES. The fifty U.S. states and the District of Columbia are reported by the state postal abbreviation. The following values are used for other areas:\n\n'XX' = 'Unknown', 'AA' = 'Armed Forces Central/South America', 'AE' = 'Armed Forces Europe', 'AP' = 'Armed Forces Pacific'\n'AS' = 'American Samoa', 'GU' = 'Guam', 'MP' = 'North Mariana Islands', 'PR' = 'Puerto Rico', 'VI' = 'Virgin Islands'\n'ZZ' = 'Foreign Country'"
+              },
+              {
+                "name": "Suplr_Prvdr_State_FIPS",
+                "label": "Supplier Provider State FIPS Code",
+                "description": "FIPS code for suppliers state."
+              },
+              {
+                "name": "Suplr_Prvdr_Zip5",
+                "label": "Supplier Provider ZIP",
+                "description": "The supplier\u2019s ZIP code, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_CAT",
+                "label": "Supplier Provider RUCA Category",
+                "description": "Urban-rural designation based on RUCA codes."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA",
+                "label": "Supplier Provider RUCA",
+                "description": "Rural-Urban Commuting Area Codes (RUCAs), are a Census tract-based classification scheme that utilizes the standard Bureau of Census Urbanized Area and Urban Cluster definitions in combination with work commuting information to characterize all of the nation's Census tracts regarding their rural and urban status and relationships. The supplier ZIP code was cross walked to the United States Department of Agriculture (USDA) 2010 Rural-Urban Commuting Area Codes (https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes\u2026)."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_Desc",
+                "label": "Supplier Provider RUCA Description",
+                "description": "Description of Rural-Urban Commuting Area (RUCA) Code"
+              },
+              {
+                "name": "Suplr_Prvdr_Cntry",
+                "label": "Supplier Provider Country",
+                "description": "The country where the supplier is located, as reported in NPPES. The country code will be \u2018US\u2019 for any state or U.S. possession."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Cd",
+                "label": "Supplier Provider Specialty Code",
+                "description": "Derived from the Medicare provider/supplier specialty code reported on all of the NPI's Part B non-institutional claims (DMEPOS &amp; non-DMEPOS). For suppliers that have more than one Medicare specialty code reported on their claims, the Medicare specialty code associated with the largest number of services was used. Where a prescriber's NPI did not have associated Part B claims, the taxonomy code associated with the NPI in NPPES was mapped to a Medicare specialty code using an external crosswalk published here: https://data.cms.gov/beta/provider-characteristics/medicare-provider-su\u2026. For any taxonomy codes that could not be mapped to a Medicare specialty code, the taxonomy classification description was used."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Desc",
+                "label": "Supplier Provider Specialty Description",
+                "description": "Description for Rfrg_Prvdr_Spclty_Cd."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Srce",
+                "label": "Supplier Provider Specialty Source",
+                "description": "A variable that indicates the source of the supplier Specialty.  The values are claims-specialty or NPPES-specialty"
+              },
+              {
+                "name": "RBCS_Lvl",
+                "label": "RBCS Level",
+                "description": "High level grouping of the Restructured BETOS Classification System (RBCS) identifier into three groups including Durable Medical Equipment, Prosthetic and Orthotic Devices, and Drugs and Nutritional Products."
+              },
+              {
+                "name": "RBCS_Id",
+                "label": "RBCS ID",
+                "description": "RBCS identifier which is comprised of 6 characters. The first character identifies the category; the second character identifies the subcategory; the third, fourth, and fifth characters identify the family, and the sixth character identifies whether the service is a major procedure."
+              },
+              {
+                "name": "RBCS_Desc",
+                "label": "RBCS Description",
+                "description": "A concatenation of the RBCS category and RBCS subcategory description."
+              },
+              {
+                "name": "HCPCS_CD",
+                "label": "HCPCS Code",
+                "description": "HCPCS code for the specific product or service furnished by the DMEPOS supplier. Beginning with calendar year 2015 data, oral cancer drugs billed by providers using the national drug code (NDC) and previously identified with HCPCS codes beginning with \u2018WW\u2019 have been re-classified to the appropriate corresponding HCPCS code beginning with \u2018J\u2019. For additional information on HCPCS codes, please visit: https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets/Alpha-Numeric-\u2026."
+              },
+              {
+                "name": "HCPCS_Desc",
+                "label": "HCPCS Description",
+                "description": "Description of the HCPCS code for the specific product or service furnished by the DMEPOS supplier."
+              },
+              {
+                "name": "Suplr_Rentl_Ind",
+                "label": "Supplier Rental Indicator",
+                "description": "Identifies whether the DMEPOS product/service submitted on the supplier's claim is rental or non-rental. A value of \u2018Y\u2019 indicates rental. A value of \u2018N\u2019 indicates non-rental. The indicator is derived from either the first or second HCPCS modifier on the supplier\u2019s claim line item having a value of \u2018RR\u2019."
+              },
+              {
+                "name": "Tot_Suplr_Benes",
+                "label": "Number of Supplier Beneficiaries",
+                "description": "Number of beneficiaries associated with the supplier DMEPOS products/services ordered by the supplier. Beneficiary counts fewer than 11 have been suppressed to protect the privacy of Medicare beneficiaries."
+              },
+              {
+                "name": "Tot_Suplr_Clms",
+                "label": "Number of Supplier Claims",
+                "description": "Number of DMEPOS claims submitted by the supplier, reflecting products/services ordered by the supplier. Aggregated records based on Tot_Suplr_Clms fewer than 11 are not included in the data file."
+              },
+              {
+                "name": "Tot_Suplr_Srvcs",
+                "label": "Number of Supplier Services",
+                "description": "Number of DMEPOS products/services rendered by the supplier; note that the metrics used to count the number provided can vary from service to service."
+              },
+              {
+                "name": "Avg_Suplr_Sbmtd_Chrg",
+                "label": "Average Supplier Submitted Charges",
+                "description": "Average of the charges that suppliers submit for DMEPOS products/services. Total submitted charges can be calculated by multiplying the Avg_Suplr_Sbmtd_Chrg byTot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Alowd_Amt",
+                "label": "Average Supplier Medicare Allowed Amount",
+                "description": "Average Medicare allowed amounts for the DMEPOS product/service rendered by suppliers. Medicare allowed amounts includes the amount Medicare pays, the deductible and coinsurance amounts that the beneficiary is responsible for paying, and any amounts that a third party is responsible for paying. Total Medicare allowed amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Alowd_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Pymt_Amt",
+                "label": "Average Supplier Medicare Payment Amount",
+                "description": "Average amount that Medicare paid suppliers after deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service. Total Medicare payment amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Pymt_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Stdzd_Amt",
+                "label": "Average Supplier Medicare Standard Payment Amount",
+                "description": "Average amount that Medicare paid after beneficiary deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service and after standardization of the Medicare payment has been applied. Standardization removes geographic differences in payment rates for individual product/services and makes Medicare payments across geographic areas comparable. Note: This variable is available starting with the calendar year 2014 data."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service : 2021-03-26",
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2021-01-01",
+        "endDate": "2021-12-31"
+      }
+    ],
+    "modified": "2025-03-26",
+    "license": null,
+    "description": "The Medicare Durable Medical Equipment, Devices & Supplies by Supplier and Service dataset contains information on usage, payments and submitted charges organized by supplier National Provider Identifier (NPI), Healthcare Common Procedure Coding System (HCPCS) code, and supplier rental indicator.",
+    "landingPage": {
+      "@type": "Document",
+      "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service",
+      "accessURL": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-supplier-and-service"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/e531ffc9-57ad-48db-8d88-f686edb8b8e1/data-viewer",
+    "files": [
+      {
+        "url": "https://data.cms.gov/sites/default/files/2025-11/6179521b-f3fd-4ea9-bdff-a1cae37466e0/mup_dme_ry25_p05_v20_dy21_suphpr.csv",
+        "license": "https://www.usa.gov/government-works",
+        "api_id": "e531ffc9-57ad-48db-8d88-f686edb8b8e1",
+        "status": 200,
+        "bytes": "20",
+        "etag": null,
+        "last_modified": "Wed, 12 Nov 2025 12:34:40 GMT",
+        "count": {
+          "found_rows": 508052,
+          "total_rows": 508052
+        },
+        "sample": [
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3808",
+            "HCPCS_Desc": "Wrist hand finger orthosis, rigid without joints, may include soft interface material; straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "69",
+            "Tot_Suplr_Clms": "79",
+            "Tot_Suplr_Srvcs": "82",
+            "Avg_Suplr_Sbmtd_Chrg": "435.6097561",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "325.20268293",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "257.56170732",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "262.39573171"
+          },
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3906",
+            "HCPCS_Desc": "Wrist hand orthosis, without joints, may include soft interface, straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "30",
+            "Tot_Suplr_Clms": "30",
+            "Tot_Suplr_Srvcs": "35",
+            "Avg_Suplr_Sbmtd_Chrg": "448.28571429",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "439.85285714",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "351.13428571",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "315.41628571"
+          }
+        ],
+        "dictionary": {
+          "identifier": "a73de283-60c2-49da-a0c8-c2a0fe41bf57",
+          "data": {
+            "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service Data Dictionary",
+            "fields": [
+              {
+                "name": "Suplr_NPI",
+                "label": "Supplier NPI",
+                "description": "National Provider Identifier (NPI) for the supplying provider on the DMEPOS claim."
+              },
+              {
+                "name": "Suplr_Prvdr_Last_Name_Org",
+                "label": "Supplier Provider Last Name / Organization Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s last name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this is the organization name."
+              },
+              {
+                "name": "Suplr_Prvdr_First_Name",
+                "label": "Supplier Provider First Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s first name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_MI",
+                "label": "Supplier Provider Middle Initial",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s middle initial. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Crdntls",
+                "label": "Supplier Credentials",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), these are the supplier\u2019s credentials. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Ent_Cd",
+                "label": "Supplier Entity Code",
+                "description": "Type of entity reported in NPPES. An entity code of \u2018I\u2019 identifies suppliers registered as individuals and an entity type code of \u2018O\u2019 identifies suppliers registered as organizations."
+              },
+              {
+                "name": "Suplr_Prvdr_St1",
+                "label": "Supplier Provider Street 1",
+                "description": "The first line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_St2",
+                "label": "Supplier Provider Street 2",
+                "description": "The second line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_City",
+                "label": "Supplier Provider City",
+                "description": "The city where the supplier is located, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_State_Abrvtn",
+                "label": "Supplier Provider State",
+                "description": "The state where the supplier is located, as reported in NPPES. The fifty U.S. states and the District of Columbia are reported by the state postal abbreviation. The following values are used for other areas:\n\n'XX' = 'Unknown', 'AA' = 'Armed Forces Central/South America', 'AE' = 'Armed Forces Europe', 'AP' = 'Armed Forces Pacific'\n'AS' = 'American Samoa', 'GU' = 'Guam', 'MP' = 'North Mariana Islands', 'PR' = 'Puerto Rico', 'VI' = 'Virgin Islands'\n'ZZ' = 'Foreign Country'"
+              },
+              {
+                "name": "Suplr_Prvdr_State_FIPS",
+                "label": "Supplier Provider State FIPS Code",
+                "description": "FIPS code for suppliers state."
+              },
+              {
+                "name": "Suplr_Prvdr_Zip5",
+                "label": "Supplier Provider ZIP",
+                "description": "The supplier\u2019s ZIP code, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_CAT",
+                "label": "Supplier Provider RUCA Category",
+                "description": "Urban-rural designation based on RUCA codes."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA",
+                "label": "Supplier Provider RUCA",
+                "description": "Rural-Urban Commuting Area Codes (RUCAs), are a Census tract-based classification scheme that utilizes the standard Bureau of Census Urbanized Area and Urban Cluster definitions in combination with work commuting information to characterize all of the nation's Census tracts regarding their rural and urban status and relationships. The supplier ZIP code was cross walked to the United States Department of Agriculture (USDA) 2010 Rural-Urban Commuting Area Codes (https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes\u2026)."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_Desc",
+                "label": "Supplier Provider RUCA Description",
+                "description": "Description of Rural-Urban Commuting Area (RUCA) Code"
+              },
+              {
+                "name": "Suplr_Prvdr_Cntry",
+                "label": "Supplier Provider Country",
+                "description": "The country where the supplier is located, as reported in NPPES. The country code will be \u2018US\u2019 for any state or U.S. possession."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Cd",
+                "label": "Supplier Provider Specialty Code",
+                "description": "Derived from the Medicare provider/supplier specialty code reported on all of the NPI's Part B non-institutional claims (DMEPOS &amp; non-DMEPOS). For suppliers that have more than one Medicare specialty code reported on their claims, the Medicare specialty code associated with the largest number of services was used. Where a prescriber's NPI did not have associated Part B claims, the taxonomy code associated with the NPI in NPPES was mapped to a Medicare specialty code using an external crosswalk published here: https://data.cms.gov/beta/provider-characteristics/medicare-provider-su\u2026. For any taxonomy codes that could not be mapped to a Medicare specialty code, the taxonomy classification description was used."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Desc",
+                "label": "Supplier Provider Specialty Description",
+                "description": "Description for Rfrg_Prvdr_Spclty_Cd."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Srce",
+                "label": "Supplier Provider Specialty Source",
+                "description": "A variable that indicates the source of the supplier Specialty.  The values are claims-specialty or NPPES-specialty"
+              },
+              {
+                "name": "RBCS_Lvl",
+                "label": "RBCS Level",
+                "description": "High level grouping of the Restructured BETOS Classification System (RBCS) identifier into three groups including Durable Medical Equipment, Prosthetic and Orthotic Devices, and Drugs and Nutritional Products."
+              },
+              {
+                "name": "RBCS_Id",
+                "label": "RBCS ID",
+                "description": "RBCS identifier which is comprised of 6 characters. The first character identifies the category; the second character identifies the subcategory; the third, fourth, and fifth characters identify the family, and the sixth character identifies whether the service is a major procedure."
+              },
+              {
+                "name": "RBCS_Desc",
+                "label": "RBCS Description",
+                "description": "A concatenation of the RBCS category and RBCS subcategory description."
+              },
+              {
+                "name": "HCPCS_CD",
+                "label": "HCPCS Code",
+                "description": "HCPCS code for the specific product or service furnished by the DMEPOS supplier. Beginning with calendar year 2015 data, oral cancer drugs billed by providers using the national drug code (NDC) and previously identified with HCPCS codes beginning with \u2018WW\u2019 have been re-classified to the appropriate corresponding HCPCS code beginning with \u2018J\u2019. For additional information on HCPCS codes, please visit: https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets/Alpha-Numeric-\u2026."
+              },
+              {
+                "name": "HCPCS_Desc",
+                "label": "HCPCS Description",
+                "description": "Description of the HCPCS code for the specific product or service furnished by the DMEPOS supplier."
+              },
+              {
+                "name": "Suplr_Rentl_Ind",
+                "label": "Supplier Rental Indicator",
+                "description": "Identifies whether the DMEPOS product/service submitted on the supplier's claim is rental or non-rental. A value of \u2018Y\u2019 indicates rental. A value of \u2018N\u2019 indicates non-rental. The indicator is derived from either the first or second HCPCS modifier on the supplier\u2019s claim line item having a value of \u2018RR\u2019."
+              },
+              {
+                "name": "Tot_Suplr_Benes",
+                "label": "Number of Supplier Beneficiaries",
+                "description": "Number of beneficiaries associated with the supplier DMEPOS products/services ordered by the supplier. Beneficiary counts fewer than 11 have been suppressed to protect the privacy of Medicare beneficiaries."
+              },
+              {
+                "name": "Tot_Suplr_Clms",
+                "label": "Number of Supplier Claims",
+                "description": "Number of DMEPOS claims submitted by the supplier, reflecting products/services ordered by the supplier. Aggregated records based on Tot_Suplr_Clms fewer than 11 are not included in the data file."
+              },
+              {
+                "name": "Tot_Suplr_Srvcs",
+                "label": "Number of Supplier Services",
+                "description": "Number of DMEPOS products/services rendered by the supplier; note that the metrics used to count the number provided can vary from service to service."
+              },
+              {
+                "name": "Avg_Suplr_Sbmtd_Chrg",
+                "label": "Average Supplier Submitted Charges",
+                "description": "Average of the charges that suppliers submit for DMEPOS products/services. Total submitted charges can be calculated by multiplying the Avg_Suplr_Sbmtd_Chrg byTot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Alowd_Amt",
+                "label": "Average Supplier Medicare Allowed Amount",
+                "description": "Average Medicare allowed amounts for the DMEPOS product/service rendered by suppliers. Medicare allowed amounts includes the amount Medicare pays, the deductible and coinsurance amounts that the beneficiary is responsible for paying, and any amounts that a third party is responsible for paying. Total Medicare allowed amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Alowd_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Pymt_Amt",
+                "label": "Average Supplier Medicare Payment Amount",
+                "description": "Average amount that Medicare paid suppliers after deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service. Total Medicare payment amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Pymt_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Stdzd_Amt",
+                "label": "Average Supplier Medicare Standard Payment Amount",
+                "description": "Average amount that Medicare paid after beneficiary deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service and after standardization of the Medicare payment has been applied. Standardization removes geographic differences in payment rates for individual product/services and makes Medicare payments across geographic areas comparable. Note: This variable is available starting with the calendar year 2014 data."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service : 2020-03-26",
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2020-01-01",
+        "endDate": "2020-12-31"
+      }
+    ],
+    "modified": "2025-03-26",
+    "license": null,
+    "description": "The Medicare Durable Medical Equipment, Devices & Supplies by Supplier and Service dataset contains information on usage, payments and submitted charges organized by supplier National Provider Identifier (NPI), Healthcare Common Procedure Coding System (HCPCS) code, and supplier rental indicator.",
+    "landingPage": {
+      "@type": "Document",
+      "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service",
+      "accessURL": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-supplier-and-service"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/1fe3a8c3-ecfd-44b9-9418-fda1843f72a5/data-viewer",
+    "files": [
+      {
+        "url": "https://data.cms.gov/sites/default/files/2025-11/40afca01-d1d8-4ac3-9607-4f3bba8d4182/mup_dme_ry25_p05_v20_dy20_suphpr.csv",
+        "license": "https://www.usa.gov/government-works",
+        "api_id": "1fe3a8c3-ecfd-44b9-9418-fda1843f72a5",
+        "status": 200,
+        "bytes": "20",
+        "etag": null,
+        "last_modified": "Wed, 12 Nov 2025 12:33:48 GMT",
+        "count": {
+          "found_rows": 542090,
+          "total_rows": 542090
+        },
+        "sample": [
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3808",
+            "HCPCS_Desc": "Wrist hand finger orthosis, rigid without joints, may include soft interface material; straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "66",
+            "Tot_Suplr_Clms": "73",
+            "Tot_Suplr_Srvcs": "82",
+            "Avg_Suplr_Sbmtd_Chrg": "400",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "324.55317073",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "258.30682927",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "264.41"
+          },
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3906",
+            "HCPCS_Desc": "Wrist hand orthosis, without joints, may include soft interface, straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "24",
+            "Tot_Suplr_Clms": "25",
+            "Tot_Suplr_Srvcs": "27",
+            "Avg_Suplr_Sbmtd_Chrg": "408.33333333",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "406.89444444",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "324.2937037",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "315.52"
+          }
+        ],
+        "dictionary": {
+          "identifier": "a73de283-60c2-49da-a0c8-c2a0fe41bf57",
+          "data": {
+            "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service Data Dictionary",
+            "fields": [
+              {
+                "name": "Suplr_NPI",
+                "label": "Supplier NPI",
+                "description": "National Provider Identifier (NPI) for the supplying provider on the DMEPOS claim."
+              },
+              {
+                "name": "Suplr_Prvdr_Last_Name_Org",
+                "label": "Supplier Provider Last Name / Organization Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s last name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this is the organization name."
+              },
+              {
+                "name": "Suplr_Prvdr_First_Name",
+                "label": "Supplier Provider First Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s first name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_MI",
+                "label": "Supplier Provider Middle Initial",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s middle initial. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Crdntls",
+                "label": "Supplier Credentials",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), these are the supplier\u2019s credentials. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Ent_Cd",
+                "label": "Supplier Entity Code",
+                "description": "Type of entity reported in NPPES. An entity code of \u2018I\u2019 identifies suppliers registered as individuals and an entity type code of \u2018O\u2019 identifies suppliers registered as organizations."
+              },
+              {
+                "name": "Suplr_Prvdr_St1",
+                "label": "Supplier Provider Street 1",
+                "description": "The first line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_St2",
+                "label": "Supplier Provider Street 2",
+                "description": "The second line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_City",
+                "label": "Supplier Provider City",
+                "description": "The city where the supplier is located, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_State_Abrvtn",
+                "label": "Supplier Provider State",
+                "description": "The state where the supplier is located, as reported in NPPES. The fifty U.S. states and the District of Columbia are reported by the state postal abbreviation. The following values are used for other areas:\n\n'XX' = 'Unknown', 'AA' = 'Armed Forces Central/South America', 'AE' = 'Armed Forces Europe', 'AP' = 'Armed Forces Pacific'\n'AS' = 'American Samoa', 'GU' = 'Guam', 'MP' = 'North Mariana Islands', 'PR' = 'Puerto Rico', 'VI' = 'Virgin Islands'\n'ZZ' = 'Foreign Country'"
+              },
+              {
+                "name": "Suplr_Prvdr_State_FIPS",
+                "label": "Supplier Provider State FIPS Code",
+                "description": "FIPS code for suppliers state."
+              },
+              {
+                "name": "Suplr_Prvdr_Zip5",
+                "label": "Supplier Provider ZIP",
+                "description": "The supplier\u2019s ZIP code, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_CAT",
+                "label": "Supplier Provider RUCA Category",
+                "description": "Urban-rural designation based on RUCA codes."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA",
+                "label": "Supplier Provider RUCA",
+                "description": "Rural-Urban Commuting Area Codes (RUCAs), are a Census tract-based classification scheme that utilizes the standard Bureau of Census Urbanized Area and Urban Cluster definitions in combination with work commuting information to characterize all of the nation's Census tracts regarding their rural and urban status and relationships. The supplier ZIP code was cross walked to the United States Department of Agriculture (USDA) 2010 Rural-Urban Commuting Area Codes (https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes\u2026)."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_Desc",
+                "label": "Supplier Provider RUCA Description",
+                "description": "Description of Rural-Urban Commuting Area (RUCA) Code"
+              },
+              {
+                "name": "Suplr_Prvdr_Cntry",
+                "label": "Supplier Provider Country",
+                "description": "The country where the supplier is located, as reported in NPPES. The country code will be \u2018US\u2019 for any state or U.S. possession."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Cd",
+                "label": "Supplier Provider Specialty Code",
+                "description": "Derived from the Medicare provider/supplier specialty code reported on all of the NPI's Part B non-institutional claims (DMEPOS &amp; non-DMEPOS). For suppliers that have more than one Medicare specialty code reported on their claims, the Medicare specialty code associated with the largest number of services was used. Where a prescriber's NPI did not have associated Part B claims, the taxonomy code associated with the NPI in NPPES was mapped to a Medicare specialty code using an external crosswalk published here: https://data.cms.gov/beta/provider-characteristics/medicare-provider-su\u2026. For any taxonomy codes that could not be mapped to a Medicare specialty code, the taxonomy classification description was used."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Desc",
+                "label": "Supplier Provider Specialty Description",
+                "description": "Description for Rfrg_Prvdr_Spclty_Cd."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Srce",
+                "label": "Supplier Provider Specialty Source",
+                "description": "A variable that indicates the source of the supplier Specialty.  The values are claims-specialty or NPPES-specialty"
+              },
+              {
+                "name": "RBCS_Lvl",
+                "label": "RBCS Level",
+                "description": "High level grouping of the Restructured BETOS Classification System (RBCS) identifier into three groups including Durable Medical Equipment, Prosthetic and Orthotic Devices, and Drugs and Nutritional Products."
+              },
+              {
+                "name": "RBCS_Id",
+                "label": "RBCS ID",
+                "description": "RBCS identifier which is comprised of 6 characters. The first character identifies the category; the second character identifies the subcategory; the third, fourth, and fifth characters identify the family, and the sixth character identifies whether the service is a major procedure."
+              },
+              {
+                "name": "RBCS_Desc",
+                "label": "RBCS Description",
+                "description": "A concatenation of the RBCS category and RBCS subcategory description."
+              },
+              {
+                "name": "HCPCS_CD",
+                "label": "HCPCS Code",
+                "description": "HCPCS code for the specific product or service furnished by the DMEPOS supplier. Beginning with calendar year 2015 data, oral cancer drugs billed by providers using the national drug code (NDC) and previously identified with HCPCS codes beginning with \u2018WW\u2019 have been re-classified to the appropriate corresponding HCPCS code beginning with \u2018J\u2019. For additional information on HCPCS codes, please visit: https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets/Alpha-Numeric-\u2026."
+              },
+              {
+                "name": "HCPCS_Desc",
+                "label": "HCPCS Description",
+                "description": "Description of the HCPCS code for the specific product or service furnished by the DMEPOS supplier."
+              },
+              {
+                "name": "Suplr_Rentl_Ind",
+                "label": "Supplier Rental Indicator",
+                "description": "Identifies whether the DMEPOS product/service submitted on the supplier's claim is rental or non-rental. A value of \u2018Y\u2019 indicates rental. A value of \u2018N\u2019 indicates non-rental. The indicator is derived from either the first or second HCPCS modifier on the supplier\u2019s claim line item having a value of \u2018RR\u2019."
+              },
+              {
+                "name": "Tot_Suplr_Benes",
+                "label": "Number of Supplier Beneficiaries",
+                "description": "Number of beneficiaries associated with the supplier DMEPOS products/services ordered by the supplier. Beneficiary counts fewer than 11 have been suppressed to protect the privacy of Medicare beneficiaries."
+              },
+              {
+                "name": "Tot_Suplr_Clms",
+                "label": "Number of Supplier Claims",
+                "description": "Number of DMEPOS claims submitted by the supplier, reflecting products/services ordered by the supplier. Aggregated records based on Tot_Suplr_Clms fewer than 11 are not included in the data file."
+              },
+              {
+                "name": "Tot_Suplr_Srvcs",
+                "label": "Number of Supplier Services",
+                "description": "Number of DMEPOS products/services rendered by the supplier; note that the metrics used to count the number provided can vary from service to service."
+              },
+              {
+                "name": "Avg_Suplr_Sbmtd_Chrg",
+                "label": "Average Supplier Submitted Charges",
+                "description": "Average of the charges that suppliers submit for DMEPOS products/services. Total submitted charges can be calculated by multiplying the Avg_Suplr_Sbmtd_Chrg byTot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Alowd_Amt",
+                "label": "Average Supplier Medicare Allowed Amount",
+                "description": "Average Medicare allowed amounts for the DMEPOS product/service rendered by suppliers. Medicare allowed amounts includes the amount Medicare pays, the deductible and coinsurance amounts that the beneficiary is responsible for paying, and any amounts that a third party is responsible for paying. Total Medicare allowed amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Alowd_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Pymt_Amt",
+                "label": "Average Supplier Medicare Payment Amount",
+                "description": "Average amount that Medicare paid suppliers after deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service. Total Medicare payment amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Pymt_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Stdzd_Amt",
+                "label": "Average Supplier Medicare Standard Payment Amount",
+                "description": "Average amount that Medicare paid after beneficiary deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service and after standardization of the Medicare payment has been applied. Standardization removes geographic differences in payment rates for individual product/services and makes Medicare payments across geographic areas comparable. Note: This variable is available starting with the calendar year 2014 data."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service : 2019-03-26",
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2019-01-01",
+        "endDate": "2019-12-31"
+      }
+    ],
+    "modified": "2025-03-26",
+    "license": null,
+    "description": "The Medicare Durable Medical Equipment, Devices & Supplies by Supplier and Service dataset contains information on usage, payments and submitted charges organized by supplier National Provider Identifier (NPI), Healthcare Common Procedure Coding System (HCPCS) code, and supplier rental indicator.",
+    "landingPage": {
+      "@type": "Document",
+      "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service",
+      "accessURL": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-supplier-and-service"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/5165dbdd-eae3-4b94-82cd-da635e00e0fa/data-viewer",
+    "files": [
+      {
+        "url": "https://data.cms.gov/sites/default/files/2025-11/52254d8e-d851-46ad-8248-39fc86388267/mup_dme_ry25_p05_v20_dy19_suphpr.csv",
+        "license": "https://www.usa.gov/government-works",
+        "api_id": "5165dbdd-eae3-4b94-82cd-da635e00e0fa",
+        "status": 200,
+        "bytes": "20",
+        "etag": null,
+        "last_modified": "Wed, 12 Nov 2025 12:32:46 GMT",
+        "count": {
+          "found_rows": 575223,
+          "total_rows": 575223
+        },
+        "sample": [
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3808",
+            "HCPCS_Desc": "Wrist hand finger orthosis, rigid without joints, may include soft interface material; straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "69",
+            "Tot_Suplr_Clms": "77",
+            "Tot_Suplr_Srvcs": "78",
+            "Avg_Suplr_Sbmtd_Chrg": "398.07692308",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "321.64371795",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "250.30525641",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "260.20064103"
+          },
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3906",
+            "HCPCS_Desc": "Wrist hand orthosis, without joints, may include soft interface, straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "37",
+            "Tot_Suplr_Clms": "40",
+            "Tot_Suplr_Srvcs": "40",
+            "Avg_Suplr_Sbmtd_Chrg": "419.375",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "415.53425",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "322.734",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "309.6645"
+          }
+        ],
+        "dictionary": {
+          "identifier": "a73de283-60c2-49da-a0c8-c2a0fe41bf57",
+          "data": {
+            "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service Data Dictionary",
+            "fields": [
+              {
+                "name": "Suplr_NPI",
+                "label": "Supplier NPI",
+                "description": "National Provider Identifier (NPI) for the supplying provider on the DMEPOS claim."
+              },
+              {
+                "name": "Suplr_Prvdr_Last_Name_Org",
+                "label": "Supplier Provider Last Name / Organization Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s last name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this is the organization name."
+              },
+              {
+                "name": "Suplr_Prvdr_First_Name",
+                "label": "Supplier Provider First Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s first name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_MI",
+                "label": "Supplier Provider Middle Initial",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s middle initial. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Crdntls",
+                "label": "Supplier Credentials",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), these are the supplier\u2019s credentials. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Ent_Cd",
+                "label": "Supplier Entity Code",
+                "description": "Type of entity reported in NPPES. An entity code of \u2018I\u2019 identifies suppliers registered as individuals and an entity type code of \u2018O\u2019 identifies suppliers registered as organizations."
+              },
+              {
+                "name": "Suplr_Prvdr_St1",
+                "label": "Supplier Provider Street 1",
+                "description": "The first line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_St2",
+                "label": "Supplier Provider Street 2",
+                "description": "The second line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_City",
+                "label": "Supplier Provider City",
+                "description": "The city where the supplier is located, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_State_Abrvtn",
+                "label": "Supplier Provider State",
+                "description": "The state where the supplier is located, as reported in NPPES. The fifty U.S. states and the District of Columbia are reported by the state postal abbreviation. The following values are used for other areas:\n\n'XX' = 'Unknown', 'AA' = 'Armed Forces Central/South America', 'AE' = 'Armed Forces Europe', 'AP' = 'Armed Forces Pacific'\n'AS' = 'American Samoa', 'GU' = 'Guam', 'MP' = 'North Mariana Islands', 'PR' = 'Puerto Rico', 'VI' = 'Virgin Islands'\n'ZZ' = 'Foreign Country'"
+              },
+              {
+                "name": "Suplr_Prvdr_State_FIPS",
+                "label": "Supplier Provider State FIPS Code",
+                "description": "FIPS code for suppliers state."
+              },
+              {
+                "name": "Suplr_Prvdr_Zip5",
+                "label": "Supplier Provider ZIP",
+                "description": "The supplier\u2019s ZIP code, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_CAT",
+                "label": "Supplier Provider RUCA Category",
+                "description": "Urban-rural designation based on RUCA codes."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA",
+                "label": "Supplier Provider RUCA",
+                "description": "Rural-Urban Commuting Area Codes (RUCAs), are a Census tract-based classification scheme that utilizes the standard Bureau of Census Urbanized Area and Urban Cluster definitions in combination with work commuting information to characterize all of the nation's Census tracts regarding their rural and urban status and relationships. The supplier ZIP code was cross walked to the United States Department of Agriculture (USDA) 2010 Rural-Urban Commuting Area Codes (https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes\u2026)."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_Desc",
+                "label": "Supplier Provider RUCA Description",
+                "description": "Description of Rural-Urban Commuting Area (RUCA) Code"
+              },
+              {
+                "name": "Suplr_Prvdr_Cntry",
+                "label": "Supplier Provider Country",
+                "description": "The country where the supplier is located, as reported in NPPES. The country code will be \u2018US\u2019 for any state or U.S. possession."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Cd",
+                "label": "Supplier Provider Specialty Code",
+                "description": "Derived from the Medicare provider/supplier specialty code reported on all of the NPI's Part B non-institutional claims (DMEPOS &amp; non-DMEPOS). For suppliers that have more than one Medicare specialty code reported on their claims, the Medicare specialty code associated with the largest number of services was used. Where a prescriber's NPI did not have associated Part B claims, the taxonomy code associated with the NPI in NPPES was mapped to a Medicare specialty code using an external crosswalk published here: https://data.cms.gov/beta/provider-characteristics/medicare-provider-su\u2026. For any taxonomy codes that could not be mapped to a Medicare specialty code, the taxonomy classification description was used."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Desc",
+                "label": "Supplier Provider Specialty Description",
+                "description": "Description for Rfrg_Prvdr_Spclty_Cd."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Srce",
+                "label": "Supplier Provider Specialty Source",
+                "description": "A variable that indicates the source of the supplier Specialty.  The values are claims-specialty or NPPES-specialty"
+              },
+              {
+                "name": "RBCS_Lvl",
+                "label": "RBCS Level",
+                "description": "High level grouping of the Restructured BETOS Classification System (RBCS) identifier into three groups including Durable Medical Equipment, Prosthetic and Orthotic Devices, and Drugs and Nutritional Products."
+              },
+              {
+                "name": "RBCS_Id",
+                "label": "RBCS ID",
+                "description": "RBCS identifier which is comprised of 6 characters. The first character identifies the category; the second character identifies the subcategory; the third, fourth, and fifth characters identify the family, and the sixth character identifies whether the service is a major procedure."
+              },
+              {
+                "name": "RBCS_Desc",
+                "label": "RBCS Description",
+                "description": "A concatenation of the RBCS category and RBCS subcategory description."
+              },
+              {
+                "name": "HCPCS_CD",
+                "label": "HCPCS Code",
+                "description": "HCPCS code for the specific product or service furnished by the DMEPOS supplier. Beginning with calendar year 2015 data, oral cancer drugs billed by providers using the national drug code (NDC) and previously identified with HCPCS codes beginning with \u2018WW\u2019 have been re-classified to the appropriate corresponding HCPCS code beginning with \u2018J\u2019. For additional information on HCPCS codes, please visit: https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets/Alpha-Numeric-\u2026."
+              },
+              {
+                "name": "HCPCS_Desc",
+                "label": "HCPCS Description",
+                "description": "Description of the HCPCS code for the specific product or service furnished by the DMEPOS supplier."
+              },
+              {
+                "name": "Suplr_Rentl_Ind",
+                "label": "Supplier Rental Indicator",
+                "description": "Identifies whether the DMEPOS product/service submitted on the supplier's claim is rental or non-rental. A value of \u2018Y\u2019 indicates rental. A value of \u2018N\u2019 indicates non-rental. The indicator is derived from either the first or second HCPCS modifier on the supplier\u2019s claim line item having a value of \u2018RR\u2019."
+              },
+              {
+                "name": "Tot_Suplr_Benes",
+                "label": "Number of Supplier Beneficiaries",
+                "description": "Number of beneficiaries associated with the supplier DMEPOS products/services ordered by the supplier. Beneficiary counts fewer than 11 have been suppressed to protect the privacy of Medicare beneficiaries."
+              },
+              {
+                "name": "Tot_Suplr_Clms",
+                "label": "Number of Supplier Claims",
+                "description": "Number of DMEPOS claims submitted by the supplier, reflecting products/services ordered by the supplier. Aggregated records based on Tot_Suplr_Clms fewer than 11 are not included in the data file."
+              },
+              {
+                "name": "Tot_Suplr_Srvcs",
+                "label": "Number of Supplier Services",
+                "description": "Number of DMEPOS products/services rendered by the supplier; note that the metrics used to count the number provided can vary from service to service."
+              },
+              {
+                "name": "Avg_Suplr_Sbmtd_Chrg",
+                "label": "Average Supplier Submitted Charges",
+                "description": "Average of the charges that suppliers submit for DMEPOS products/services. Total submitted charges can be calculated by multiplying the Avg_Suplr_Sbmtd_Chrg byTot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Alowd_Amt",
+                "label": "Average Supplier Medicare Allowed Amount",
+                "description": "Average Medicare allowed amounts for the DMEPOS product/service rendered by suppliers. Medicare allowed amounts includes the amount Medicare pays, the deductible and coinsurance amounts that the beneficiary is responsible for paying, and any amounts that a third party is responsible for paying. Total Medicare allowed amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Alowd_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Pymt_Amt",
+                "label": "Average Supplier Medicare Payment Amount",
+                "description": "Average amount that Medicare paid suppliers after deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service. Total Medicare payment amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Pymt_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Stdzd_Amt",
+                "label": "Average Supplier Medicare Standard Payment Amount",
+                "description": "Average amount that Medicare paid after beneficiary deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service and after standardization of the Medicare payment has been applied. Standardization removes geographic differences in payment rates for individual product/services and makes Medicare payments across geographic areas comparable. Note: This variable is available starting with the calendar year 2014 data."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service : 2018-03-26",
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2018-01-01",
+        "endDate": "2018-12-31"
+      }
+    ],
+    "modified": "2025-03-26",
+    "license": null,
+    "description": "The Medicare Durable Medical Equipment, Devices & Supplies by Supplier and Service dataset contains information on usage, payments and submitted charges organized by supplier National Provider Identifier (NPI), Healthcare Common Procedure Coding System (HCPCS) code, and supplier rental indicator.",
+    "landingPage": {
+      "@type": "Document",
+      "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service",
+      "accessURL": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-supplier-and-service"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/18446ef8-3873-485a-8541-b43149cf91c0/data-viewer",
+    "files": [
+      {
+        "url": "https://data.cms.gov/sites/default/files/2025-11/fbc67c84-4475-47d5-b2fb-a7b8d164fcf7/mup_dme_ry25_p05_v20_dy18_suphpr.csv",
+        "license": "https://www.usa.gov/government-works",
+        "api_id": "18446ef8-3873-485a-8541-b43149cf91c0",
+        "status": 200,
+        "bytes": "20",
+        "etag": null,
+        "last_modified": "Wed, 12 Nov 2025 12:31:28 GMT",
+        "count": {
+          "found_rows": 577865,
+          "total_rows": 577865
+        },
+        "sample": [
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3808",
+            "HCPCS_Desc": "Wrist hand finger orthosis, rigid without joints, may include soft interface material; straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "80",
+            "Tot_Suplr_Clms": "84",
+            "Tot_Suplr_Srvcs": "88",
+            "Avg_Suplr_Sbmtd_Chrg": "382.38636364",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "314.64",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "244.23636364",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "253.72670455"
+          },
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3906",
+            "HCPCS_Desc": "Wrist hand orthosis, without joints, may include soft interface, straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "37",
+            "Tot_Suplr_Clms": "37",
+            "Tot_Suplr_Srvcs": "38",
+            "Avg_Suplr_Sbmtd_Chrg": "409.21052632",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "408.77394737",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "320.47842105",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "305.67"
+          }
+        ],
+        "dictionary": {
+          "identifier": "a73de283-60c2-49da-a0c8-c2a0fe41bf57",
+          "data": {
+            "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service Data Dictionary",
+            "fields": [
+              {
+                "name": "Suplr_NPI",
+                "label": "Supplier NPI",
+                "description": "National Provider Identifier (NPI) for the supplying provider on the DMEPOS claim."
+              },
+              {
+                "name": "Suplr_Prvdr_Last_Name_Org",
+                "label": "Supplier Provider Last Name / Organization Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s last name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this is the organization name."
+              },
+              {
+                "name": "Suplr_Prvdr_First_Name",
+                "label": "Supplier Provider First Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s first name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_MI",
+                "label": "Supplier Provider Middle Initial",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s middle initial. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Crdntls",
+                "label": "Supplier Credentials",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), these are the supplier\u2019s credentials. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Ent_Cd",
+                "label": "Supplier Entity Code",
+                "description": "Type of entity reported in NPPES. An entity code of \u2018I\u2019 identifies suppliers registered as individuals and an entity type code of \u2018O\u2019 identifies suppliers registered as organizations."
+              },
+              {
+                "name": "Suplr_Prvdr_St1",
+                "label": "Supplier Provider Street 1",
+                "description": "The first line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_St2",
+                "label": "Supplier Provider Street 2",
+                "description": "The second line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_City",
+                "label": "Supplier Provider City",
+                "description": "The city where the supplier is located, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_State_Abrvtn",
+                "label": "Supplier Provider State",
+                "description": "The state where the supplier is located, as reported in NPPES. The fifty U.S. states and the District of Columbia are reported by the state postal abbreviation. The following values are used for other areas:\n\n'XX' = 'Unknown', 'AA' = 'Armed Forces Central/South America', 'AE' = 'Armed Forces Europe', 'AP' = 'Armed Forces Pacific'\n'AS' = 'American Samoa', 'GU' = 'Guam', 'MP' = 'North Mariana Islands', 'PR' = 'Puerto Rico', 'VI' = 'Virgin Islands'\n'ZZ' = 'Foreign Country'"
+              },
+              {
+                "name": "Suplr_Prvdr_State_FIPS",
+                "label": "Supplier Provider State FIPS Code",
+                "description": "FIPS code for suppliers state."
+              },
+              {
+                "name": "Suplr_Prvdr_Zip5",
+                "label": "Supplier Provider ZIP",
+                "description": "The supplier\u2019s ZIP code, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_CAT",
+                "label": "Supplier Provider RUCA Category",
+                "description": "Urban-rural designation based on RUCA codes."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA",
+                "label": "Supplier Provider RUCA",
+                "description": "Rural-Urban Commuting Area Codes (RUCAs), are a Census tract-based classification scheme that utilizes the standard Bureau of Census Urbanized Area and Urban Cluster definitions in combination with work commuting information to characterize all of the nation's Census tracts regarding their rural and urban status and relationships. The supplier ZIP code was cross walked to the United States Department of Agriculture (USDA) 2010 Rural-Urban Commuting Area Codes (https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes\u2026)."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_Desc",
+                "label": "Supplier Provider RUCA Description",
+                "description": "Description of Rural-Urban Commuting Area (RUCA) Code"
+              },
+              {
+                "name": "Suplr_Prvdr_Cntry",
+                "label": "Supplier Provider Country",
+                "description": "The country where the supplier is located, as reported in NPPES. The country code will be \u2018US\u2019 for any state or U.S. possession."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Cd",
+                "label": "Supplier Provider Specialty Code",
+                "description": "Derived from the Medicare provider/supplier specialty code reported on all of the NPI's Part B non-institutional claims (DMEPOS &amp; non-DMEPOS). For suppliers that have more than one Medicare specialty code reported on their claims, the Medicare specialty code associated with the largest number of services was used. Where a prescriber's NPI did not have associated Part B claims, the taxonomy code associated with the NPI in NPPES was mapped to a Medicare specialty code using an external crosswalk published here: https://data.cms.gov/beta/provider-characteristics/medicare-provider-su\u2026. For any taxonomy codes that could not be mapped to a Medicare specialty code, the taxonomy classification description was used."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Desc",
+                "label": "Supplier Provider Specialty Description",
+                "description": "Description for Rfrg_Prvdr_Spclty_Cd."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Srce",
+                "label": "Supplier Provider Specialty Source",
+                "description": "A variable that indicates the source of the supplier Specialty.  The values are claims-specialty or NPPES-specialty"
+              },
+              {
+                "name": "RBCS_Lvl",
+                "label": "RBCS Level",
+                "description": "High level grouping of the Restructured BETOS Classification System (RBCS) identifier into three groups including Durable Medical Equipment, Prosthetic and Orthotic Devices, and Drugs and Nutritional Products."
+              },
+              {
+                "name": "RBCS_Id",
+                "label": "RBCS ID",
+                "description": "RBCS identifier which is comprised of 6 characters. The first character identifies the category; the second character identifies the subcategory; the third, fourth, and fifth characters identify the family, and the sixth character identifies whether the service is a major procedure."
+              },
+              {
+                "name": "RBCS_Desc",
+                "label": "RBCS Description",
+                "description": "A concatenation of the RBCS category and RBCS subcategory description."
+              },
+              {
+                "name": "HCPCS_CD",
+                "label": "HCPCS Code",
+                "description": "HCPCS code for the specific product or service furnished by the DMEPOS supplier. Beginning with calendar year 2015 data, oral cancer drugs billed by providers using the national drug code (NDC) and previously identified with HCPCS codes beginning with \u2018WW\u2019 have been re-classified to the appropriate corresponding HCPCS code beginning with \u2018J\u2019. For additional information on HCPCS codes, please visit: https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets/Alpha-Numeric-\u2026."
+              },
+              {
+                "name": "HCPCS_Desc",
+                "label": "HCPCS Description",
+                "description": "Description of the HCPCS code for the specific product or service furnished by the DMEPOS supplier."
+              },
+              {
+                "name": "Suplr_Rentl_Ind",
+                "label": "Supplier Rental Indicator",
+                "description": "Identifies whether the DMEPOS product/service submitted on the supplier's claim is rental or non-rental. A value of \u2018Y\u2019 indicates rental. A value of \u2018N\u2019 indicates non-rental. The indicator is derived from either the first or second HCPCS modifier on the supplier\u2019s claim line item having a value of \u2018RR\u2019."
+              },
+              {
+                "name": "Tot_Suplr_Benes",
+                "label": "Number of Supplier Beneficiaries",
+                "description": "Number of beneficiaries associated with the supplier DMEPOS products/services ordered by the supplier. Beneficiary counts fewer than 11 have been suppressed to protect the privacy of Medicare beneficiaries."
+              },
+              {
+                "name": "Tot_Suplr_Clms",
+                "label": "Number of Supplier Claims",
+                "description": "Number of DMEPOS claims submitted by the supplier, reflecting products/services ordered by the supplier. Aggregated records based on Tot_Suplr_Clms fewer than 11 are not included in the data file."
+              },
+              {
+                "name": "Tot_Suplr_Srvcs",
+                "label": "Number of Supplier Services",
+                "description": "Number of DMEPOS products/services rendered by the supplier; note that the metrics used to count the number provided can vary from service to service."
+              },
+              {
+                "name": "Avg_Suplr_Sbmtd_Chrg",
+                "label": "Average Supplier Submitted Charges",
+                "description": "Average of the charges that suppliers submit for DMEPOS products/services. Total submitted charges can be calculated by multiplying the Avg_Suplr_Sbmtd_Chrg byTot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Alowd_Amt",
+                "label": "Average Supplier Medicare Allowed Amount",
+                "description": "Average Medicare allowed amounts for the DMEPOS product/service rendered by suppliers. Medicare allowed amounts includes the amount Medicare pays, the deductible and coinsurance amounts that the beneficiary is responsible for paying, and any amounts that a third party is responsible for paying. Total Medicare allowed amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Alowd_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Pymt_Amt",
+                "label": "Average Supplier Medicare Payment Amount",
+                "description": "Average amount that Medicare paid suppliers after deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service. Total Medicare payment amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Pymt_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Stdzd_Amt",
+                "label": "Average Supplier Medicare Standard Payment Amount",
+                "description": "Average amount that Medicare paid after beneficiary deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service and after standardization of the Medicare payment has been applied. Standardization removes geographic differences in payment rates for individual product/services and makes Medicare payments across geographic areas comparable. Note: This variable is available starting with the calendar year 2014 data."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service : 2017-03-26",
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2017-01-01",
+        "endDate": "2017-12-31"
+      }
+    ],
+    "modified": "2025-03-26",
+    "license": null,
+    "description": "The Medicare Durable Medical Equipment, Devices & Supplies by Supplier and Service dataset contains information on usage, payments and submitted charges organized by supplier National Provider Identifier (NPI), Healthcare Common Procedure Coding System (HCPCS) code, and supplier rental indicator.",
+    "landingPage": {
+      "@type": "Document",
+      "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service",
+      "accessURL": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-supplier-and-service"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/438aad4a-91a1-4a05-9d1f-7a0bd6156222/data-viewer",
+    "files": [
+      {
+        "url": "https://data.cms.gov/sites/default/files/2025-11/b7635e3b-9260-41e5-b85f-58fcaad518a8/mup_dme_ry25_p05_v20_dy17_suphpr.csv",
+        "license": "https://www.usa.gov/government-works",
+        "api_id": "438aad4a-91a1-4a05-9d1f-7a0bd6156222",
+        "status": 200,
+        "bytes": "20",
+        "etag": null,
+        "last_modified": "Wed, 12 Nov 2025 12:30:34 GMT",
+        "count": {
+          "found_rows": 587993,
+          "total_rows": 587993
+        },
+        "sample": [
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3702",
+            "HCPCS_Desc": "Elbow orthosis, without joints, may include soft interface, straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "",
+            "Tot_Suplr_Clms": "11",
+            "Tot_Suplr_Srvcs": "11",
+            "Avg_Suplr_Sbmtd_Chrg": "500",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "252.28",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "196.82545455",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "195.36454545"
+          },
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3763",
+            "HCPCS_Desc": "Elbow wrist hand orthosis, rigid, without joints, may include soft interface, straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "12",
+            "Tot_Suplr_Clms": "14",
+            "Tot_Suplr_Srvcs": "14",
+            "Avg_Suplr_Sbmtd_Chrg": "500",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "500",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "392",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "500.52071429"
+          }
+        ],
+        "dictionary": {
+          "identifier": "a73de283-60c2-49da-a0c8-c2a0fe41bf57",
+          "data": {
+            "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service Data Dictionary",
+            "fields": [
+              {
+                "name": "Suplr_NPI",
+                "label": "Supplier NPI",
+                "description": "National Provider Identifier (NPI) for the supplying provider on the DMEPOS claim."
+              },
+              {
+                "name": "Suplr_Prvdr_Last_Name_Org",
+                "label": "Supplier Provider Last Name / Organization Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s last name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this is the organization name."
+              },
+              {
+                "name": "Suplr_Prvdr_First_Name",
+                "label": "Supplier Provider First Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s first name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_MI",
+                "label": "Supplier Provider Middle Initial",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s middle initial. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Crdntls",
+                "label": "Supplier Credentials",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), these are the supplier\u2019s credentials. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Ent_Cd",
+                "label": "Supplier Entity Code",
+                "description": "Type of entity reported in NPPES. An entity code of \u2018I\u2019 identifies suppliers registered as individuals and an entity type code of \u2018O\u2019 identifies suppliers registered as organizations."
+              },
+              {
+                "name": "Suplr_Prvdr_St1",
+                "label": "Supplier Provider Street 1",
+                "description": "The first line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_St2",
+                "label": "Supplier Provider Street 2",
+                "description": "The second line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_City",
+                "label": "Supplier Provider City",
+                "description": "The city where the supplier is located, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_State_Abrvtn",
+                "label": "Supplier Provider State",
+                "description": "The state where the supplier is located, as reported in NPPES. The fifty U.S. states and the District of Columbia are reported by the state postal abbreviation. The following values are used for other areas:\n\n'XX' = 'Unknown', 'AA' = 'Armed Forces Central/South America', 'AE' = 'Armed Forces Europe', 'AP' = 'Armed Forces Pacific'\n'AS' = 'American Samoa', 'GU' = 'Guam', 'MP' = 'North Mariana Islands', 'PR' = 'Puerto Rico', 'VI' = 'Virgin Islands'\n'ZZ' = 'Foreign Country'"
+              },
+              {
+                "name": "Suplr_Prvdr_State_FIPS",
+                "label": "Supplier Provider State FIPS Code",
+                "description": "FIPS code for suppliers state."
+              },
+              {
+                "name": "Suplr_Prvdr_Zip5",
+                "label": "Supplier Provider ZIP",
+                "description": "The supplier\u2019s ZIP code, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_CAT",
+                "label": "Supplier Provider RUCA Category",
+                "description": "Urban-rural designation based on RUCA codes."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA",
+                "label": "Supplier Provider RUCA",
+                "description": "Rural-Urban Commuting Area Codes (RUCAs), are a Census tract-based classification scheme that utilizes the standard Bureau of Census Urbanized Area and Urban Cluster definitions in combination with work commuting information to characterize all of the nation's Census tracts regarding their rural and urban status and relationships. The supplier ZIP code was cross walked to the United States Department of Agriculture (USDA) 2010 Rural-Urban Commuting Area Codes (https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes\u2026)."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_Desc",
+                "label": "Supplier Provider RUCA Description",
+                "description": "Description of Rural-Urban Commuting Area (RUCA) Code"
+              },
+              {
+                "name": "Suplr_Prvdr_Cntry",
+                "label": "Supplier Provider Country",
+                "description": "The country where the supplier is located, as reported in NPPES. The country code will be \u2018US\u2019 for any state or U.S. possession."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Cd",
+                "label": "Supplier Provider Specialty Code",
+                "description": "Derived from the Medicare provider/supplier specialty code reported on all of the NPI's Part B non-institutional claims (DMEPOS &amp; non-DMEPOS). For suppliers that have more than one Medicare specialty code reported on their claims, the Medicare specialty code associated with the largest number of services was used. Where a prescriber's NPI did not have associated Part B claims, the taxonomy code associated with the NPI in NPPES was mapped to a Medicare specialty code using an external crosswalk published here: https://data.cms.gov/beta/provider-characteristics/medicare-provider-su\u2026. For any taxonomy codes that could not be mapped to a Medicare specialty code, the taxonomy classification description was used."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Desc",
+                "label": "Supplier Provider Specialty Description",
+                "description": "Description for Rfrg_Prvdr_Spclty_Cd."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Srce",
+                "label": "Supplier Provider Specialty Source",
+                "description": "A variable that indicates the source of the supplier Specialty.  The values are claims-specialty or NPPES-specialty"
+              },
+              {
+                "name": "RBCS_Lvl",
+                "label": "RBCS Level",
+                "description": "High level grouping of the Restructured BETOS Classification System (RBCS) identifier into three groups including Durable Medical Equipment, Prosthetic and Orthotic Devices, and Drugs and Nutritional Products."
+              },
+              {
+                "name": "RBCS_Id",
+                "label": "RBCS ID",
+                "description": "RBCS identifier which is comprised of 6 characters. The first character identifies the category; the second character identifies the subcategory; the third, fourth, and fifth characters identify the family, and the sixth character identifies whether the service is a major procedure."
+              },
+              {
+                "name": "RBCS_Desc",
+                "label": "RBCS Description",
+                "description": "A concatenation of the RBCS category and RBCS subcategory description."
+              },
+              {
+                "name": "HCPCS_CD",
+                "label": "HCPCS Code",
+                "description": "HCPCS code for the specific product or service furnished by the DMEPOS supplier. Beginning with calendar year 2015 data, oral cancer drugs billed by providers using the national drug code (NDC) and previously identified with HCPCS codes beginning with \u2018WW\u2019 have been re-classified to the appropriate corresponding HCPCS code beginning with \u2018J\u2019. For additional information on HCPCS codes, please visit: https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets/Alpha-Numeric-\u2026."
+              },
+              {
+                "name": "HCPCS_Desc",
+                "label": "HCPCS Description",
+                "description": "Description of the HCPCS code for the specific product or service furnished by the DMEPOS supplier."
+              },
+              {
+                "name": "Suplr_Rentl_Ind",
+                "label": "Supplier Rental Indicator",
+                "description": "Identifies whether the DMEPOS product/service submitted on the supplier's claim is rental or non-rental. A value of \u2018Y\u2019 indicates rental. A value of \u2018N\u2019 indicates non-rental. The indicator is derived from either the first or second HCPCS modifier on the supplier\u2019s claim line item having a value of \u2018RR\u2019."
+              },
+              {
+                "name": "Tot_Suplr_Benes",
+                "label": "Number of Supplier Beneficiaries",
+                "description": "Number of beneficiaries associated with the supplier DMEPOS products/services ordered by the supplier. Beneficiary counts fewer than 11 have been suppressed to protect the privacy of Medicare beneficiaries."
+              },
+              {
+                "name": "Tot_Suplr_Clms",
+                "label": "Number of Supplier Claims",
+                "description": "Number of DMEPOS claims submitted by the supplier, reflecting products/services ordered by the supplier. Aggregated records based on Tot_Suplr_Clms fewer than 11 are not included in the data file."
+              },
+              {
+                "name": "Tot_Suplr_Srvcs",
+                "label": "Number of Supplier Services",
+                "description": "Number of DMEPOS products/services rendered by the supplier; note that the metrics used to count the number provided can vary from service to service."
+              },
+              {
+                "name": "Avg_Suplr_Sbmtd_Chrg",
+                "label": "Average Supplier Submitted Charges",
+                "description": "Average of the charges that suppliers submit for DMEPOS products/services. Total submitted charges can be calculated by multiplying the Avg_Suplr_Sbmtd_Chrg byTot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Alowd_Amt",
+                "label": "Average Supplier Medicare Allowed Amount",
+                "description": "Average Medicare allowed amounts for the DMEPOS product/service rendered by suppliers. Medicare allowed amounts includes the amount Medicare pays, the deductible and coinsurance amounts that the beneficiary is responsible for paying, and any amounts that a third party is responsible for paying. Total Medicare allowed amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Alowd_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Pymt_Amt",
+                "label": "Average Supplier Medicare Payment Amount",
+                "description": "Average amount that Medicare paid suppliers after deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service. Total Medicare payment amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Pymt_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Stdzd_Amt",
+                "label": "Average Supplier Medicare Standard Payment Amount",
+                "description": "Average amount that Medicare paid after beneficiary deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service and after standardization of the Medicare payment has been applied. Standardization removes geographic differences in payment rates for individual product/services and makes Medicare payments across geographic areas comparable. Note: This variable is available starting with the calendar year 2014 data."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service : 2016-03-26",
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2016-01-01",
+        "endDate": "2016-12-31"
+      }
+    ],
+    "modified": "2025-03-26",
+    "license": null,
+    "description": "The Medicare Durable Medical Equipment, Devices & Supplies by Supplier and Service dataset contains information on usage, payments and submitted charges organized by supplier National Provider Identifier (NPI), Healthcare Common Procedure Coding System (HCPCS) code, and supplier rental indicator.",
+    "landingPage": {
+      "@type": "Document",
+      "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service",
+      "accessURL": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-supplier-and-service"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/cc033844-0d8a-4fca-9b63-9ff3c7367c6d/data-viewer",
+    "files": [
+      {
+        "url": "https://data.cms.gov/sites/default/files/2025-11/619da36a-956e-4d4a-90c0-ee1126acc925/mup_dme_ry25_p05_v20_dy16_suphpr.csv",
+        "license": "https://www.usa.gov/government-works",
+        "api_id": "cc033844-0d8a-4fca-9b63-9ff3c7367c6d",
+        "status": 200,
+        "bytes": "20",
+        "etag": null,
+        "last_modified": "Wed, 12 Nov 2025 12:27:14 GMT",
+        "count": {
+          "found_rows": 594991,
+          "total_rows": 594991
+        },
+        "sample": [
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3808",
+            "HCPCS_Desc": "Wrist hand finger orthosis, rigid without joints, may include soft interface material; straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "74",
+            "Tot_Suplr_Clms": "81",
+            "Tot_Suplr_Srvcs": "85",
+            "Avg_Suplr_Sbmtd_Chrg": "380.58823529",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "305.31741176",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "237.14482353",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "249.38929412"
+          },
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3906",
+            "HCPCS_Desc": "Wrist hand orthosis, without joints, may include soft interface, straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "54",
+            "Tot_Suplr_Clms": "59",
+            "Tot_Suplr_Srvcs": "62",
+            "Avg_Suplr_Sbmtd_Chrg": "411.29032258",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "408.96",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "319.77225806",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "299.39516129"
+          }
+        ],
+        "dictionary": {
+          "identifier": "a73de283-60c2-49da-a0c8-c2a0fe41bf57",
+          "data": {
+            "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service Data Dictionary",
+            "fields": [
+              {
+                "name": "Suplr_NPI",
+                "label": "Supplier NPI",
+                "description": "National Provider Identifier (NPI) for the supplying provider on the DMEPOS claim."
+              },
+              {
+                "name": "Suplr_Prvdr_Last_Name_Org",
+                "label": "Supplier Provider Last Name / Organization Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s last name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this is the organization name."
+              },
+              {
+                "name": "Suplr_Prvdr_First_Name",
+                "label": "Supplier Provider First Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s first name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_MI",
+                "label": "Supplier Provider Middle Initial",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s middle initial. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Crdntls",
+                "label": "Supplier Credentials",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), these are the supplier\u2019s credentials. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Ent_Cd",
+                "label": "Supplier Entity Code",
+                "description": "Type of entity reported in NPPES. An entity code of \u2018I\u2019 identifies suppliers registered as individuals and an entity type code of \u2018O\u2019 identifies suppliers registered as organizations."
+              },
+              {
+                "name": "Suplr_Prvdr_St1",
+                "label": "Supplier Provider Street 1",
+                "description": "The first line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_St2",
+                "label": "Supplier Provider Street 2",
+                "description": "The second line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_City",
+                "label": "Supplier Provider City",
+                "description": "The city where the supplier is located, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_State_Abrvtn",
+                "label": "Supplier Provider State",
+                "description": "The state where the supplier is located, as reported in NPPES. The fifty U.S. states and the District of Columbia are reported by the state postal abbreviation. The following values are used for other areas:\n\n'XX' = 'Unknown', 'AA' = 'Armed Forces Central/South America', 'AE' = 'Armed Forces Europe', 'AP' = 'Armed Forces Pacific'\n'AS' = 'American Samoa', 'GU' = 'Guam', 'MP' = 'North Mariana Islands', 'PR' = 'Puerto Rico', 'VI' = 'Virgin Islands'\n'ZZ' = 'Foreign Country'"
+              },
+              {
+                "name": "Suplr_Prvdr_State_FIPS",
+                "label": "Supplier Provider State FIPS Code",
+                "description": "FIPS code for suppliers state."
+              },
+              {
+                "name": "Suplr_Prvdr_Zip5",
+                "label": "Supplier Provider ZIP",
+                "description": "The supplier\u2019s ZIP code, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_CAT",
+                "label": "Supplier Provider RUCA Category",
+                "description": "Urban-rural designation based on RUCA codes."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA",
+                "label": "Supplier Provider RUCA",
+                "description": "Rural-Urban Commuting Area Codes (RUCAs), are a Census tract-based classification scheme that utilizes the standard Bureau of Census Urbanized Area and Urban Cluster definitions in combination with work commuting information to characterize all of the nation's Census tracts regarding their rural and urban status and relationships. The supplier ZIP code was cross walked to the United States Department of Agriculture (USDA) 2010 Rural-Urban Commuting Area Codes (https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes\u2026)."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_Desc",
+                "label": "Supplier Provider RUCA Description",
+                "description": "Description of Rural-Urban Commuting Area (RUCA) Code"
+              },
+              {
+                "name": "Suplr_Prvdr_Cntry",
+                "label": "Supplier Provider Country",
+                "description": "The country where the supplier is located, as reported in NPPES. The country code will be \u2018US\u2019 for any state or U.S. possession."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Cd",
+                "label": "Supplier Provider Specialty Code",
+                "description": "Derived from the Medicare provider/supplier specialty code reported on all of the NPI's Part B non-institutional claims (DMEPOS &amp; non-DMEPOS). For suppliers that have more than one Medicare specialty code reported on their claims, the Medicare specialty code associated with the largest number of services was used. Where a prescriber's NPI did not have associated Part B claims, the taxonomy code associated with the NPI in NPPES was mapped to a Medicare specialty code using an external crosswalk published here: https://data.cms.gov/beta/provider-characteristics/medicare-provider-su\u2026. For any taxonomy codes that could not be mapped to a Medicare specialty code, the taxonomy classification description was used."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Desc",
+                "label": "Supplier Provider Specialty Description",
+                "description": "Description for Rfrg_Prvdr_Spclty_Cd."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Srce",
+                "label": "Supplier Provider Specialty Source",
+                "description": "A variable that indicates the source of the supplier Specialty.  The values are claims-specialty or NPPES-specialty"
+              },
+              {
+                "name": "RBCS_Lvl",
+                "label": "RBCS Level",
+                "description": "High level grouping of the Restructured BETOS Classification System (RBCS) identifier into three groups including Durable Medical Equipment, Prosthetic and Orthotic Devices, and Drugs and Nutritional Products."
+              },
+              {
+                "name": "RBCS_Id",
+                "label": "RBCS ID",
+                "description": "RBCS identifier which is comprised of 6 characters. The first character identifies the category; the second character identifies the subcategory; the third, fourth, and fifth characters identify the family, and the sixth character identifies whether the service is a major procedure."
+              },
+              {
+                "name": "RBCS_Desc",
+                "label": "RBCS Description",
+                "description": "A concatenation of the RBCS category and RBCS subcategory description."
+              },
+              {
+                "name": "HCPCS_CD",
+                "label": "HCPCS Code",
+                "description": "HCPCS code for the specific product or service furnished by the DMEPOS supplier. Beginning with calendar year 2015 data, oral cancer drugs billed by providers using the national drug code (NDC) and previously identified with HCPCS codes beginning with \u2018WW\u2019 have been re-classified to the appropriate corresponding HCPCS code beginning with \u2018J\u2019. For additional information on HCPCS codes, please visit: https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets/Alpha-Numeric-\u2026."
+              },
+              {
+                "name": "HCPCS_Desc",
+                "label": "HCPCS Description",
+                "description": "Description of the HCPCS code for the specific product or service furnished by the DMEPOS supplier."
+              },
+              {
+                "name": "Suplr_Rentl_Ind",
+                "label": "Supplier Rental Indicator",
+                "description": "Identifies whether the DMEPOS product/service submitted on the supplier's claim is rental or non-rental. A value of \u2018Y\u2019 indicates rental. A value of \u2018N\u2019 indicates non-rental. The indicator is derived from either the first or second HCPCS modifier on the supplier\u2019s claim line item having a value of \u2018RR\u2019."
+              },
+              {
+                "name": "Tot_Suplr_Benes",
+                "label": "Number of Supplier Beneficiaries",
+                "description": "Number of beneficiaries associated with the supplier DMEPOS products/services ordered by the supplier. Beneficiary counts fewer than 11 have been suppressed to protect the privacy of Medicare beneficiaries."
+              },
+              {
+                "name": "Tot_Suplr_Clms",
+                "label": "Number of Supplier Claims",
+                "description": "Number of DMEPOS claims submitted by the supplier, reflecting products/services ordered by the supplier. Aggregated records based on Tot_Suplr_Clms fewer than 11 are not included in the data file."
+              },
+              {
+                "name": "Tot_Suplr_Srvcs",
+                "label": "Number of Supplier Services",
+                "description": "Number of DMEPOS products/services rendered by the supplier; note that the metrics used to count the number provided can vary from service to service."
+              },
+              {
+                "name": "Avg_Suplr_Sbmtd_Chrg",
+                "label": "Average Supplier Submitted Charges",
+                "description": "Average of the charges that suppliers submit for DMEPOS products/services. Total submitted charges can be calculated by multiplying the Avg_Suplr_Sbmtd_Chrg byTot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Alowd_Amt",
+                "label": "Average Supplier Medicare Allowed Amount",
+                "description": "Average Medicare allowed amounts for the DMEPOS product/service rendered by suppliers. Medicare allowed amounts includes the amount Medicare pays, the deductible and coinsurance amounts that the beneficiary is responsible for paying, and any amounts that a third party is responsible for paying. Total Medicare allowed amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Alowd_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Pymt_Amt",
+                "label": "Average Supplier Medicare Payment Amount",
+                "description": "Average amount that Medicare paid suppliers after deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service. Total Medicare payment amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Pymt_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Stdzd_Amt",
+                "label": "Average Supplier Medicare Standard Payment Amount",
+                "description": "Average amount that Medicare paid after beneficiary deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service and after standardization of the Medicare payment has been applied. Standardization removes geographic differences in payment rates for individual product/services and makes Medicare payments across geographic areas comparable. Note: This variable is available starting with the calendar year 2014 data."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service : 2015-03-26",
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2015-01-01",
+        "endDate": "2015-12-31"
+      }
+    ],
+    "modified": "2025-03-26",
+    "license": null,
+    "description": "The Medicare Durable Medical Equipment, Devices & Supplies by Supplier and Service dataset contains information on usage, payments and submitted charges organized by supplier National Provider Identifier (NPI), Healthcare Common Procedure Coding System (HCPCS) code, and supplier rental indicator.",
+    "landingPage": {
+      "@type": "Document",
+      "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service",
+      "accessURL": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-supplier-and-service"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/203c6d35-a271-4ad0-ac20-91a1d1409121/data-viewer",
+    "files": [
+      {
+        "url": "https://data.cms.gov/sites/default/files/2025-11/db640642-95f5-4258-a767-7d04fd1b0294/mup_dme_ry25_p05_v20_dy15_suphpr.csv",
+        "license": "https://www.usa.gov/government-works",
+        "api_id": "203c6d35-a271-4ad0-ac20-91a1d1409121",
+        "status": 200,
+        "bytes": "20",
+        "etag": null,
+        "last_modified": "Wed, 12 Nov 2025 12:26:52 GMT",
+        "count": {
+          "found_rows": 595546,
+          "total_rows": 595546
+        },
+        "sample": [
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3808",
+            "HCPCS_Desc": "Wrist hand finger orthosis, rigid without joints, may include soft interface material; straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "72",
+            "Tot_Suplr_Clms": "75",
+            "Tot_Suplr_Srvcs": "77",
+            "Avg_Suplr_Sbmtd_Chrg": "259.09090909",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "258.9938961",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "201.46766234",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "250.94636364"
+          },
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3906",
+            "HCPCS_Desc": "Wrist hand orthosis, without joints, may include soft interface, straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "52",
+            "Tot_Suplr_Clms": "54",
+            "Tot_Suplr_Srvcs": "56",
+            "Avg_Suplr_Sbmtd_Chrg": "313.39285714",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "313.39285714",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "244.07946429",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "299.70946429"
+          }
+        ],
+        "dictionary": {
+          "identifier": "a73de283-60c2-49da-a0c8-c2a0fe41bf57",
+          "data": {
+            "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service Data Dictionary",
+            "fields": [
+              {
+                "name": "Suplr_NPI",
+                "label": "Supplier NPI",
+                "description": "National Provider Identifier (NPI) for the supplying provider on the DMEPOS claim."
+              },
+              {
+                "name": "Suplr_Prvdr_Last_Name_Org",
+                "label": "Supplier Provider Last Name / Organization Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s last name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this is the organization name."
+              },
+              {
+                "name": "Suplr_Prvdr_First_Name",
+                "label": "Supplier Provider First Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s first name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_MI",
+                "label": "Supplier Provider Middle Initial",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s middle initial. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Crdntls",
+                "label": "Supplier Credentials",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), these are the supplier\u2019s credentials. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Ent_Cd",
+                "label": "Supplier Entity Code",
+                "description": "Type of entity reported in NPPES. An entity code of \u2018I\u2019 identifies suppliers registered as individuals and an entity type code of \u2018O\u2019 identifies suppliers registered as organizations."
+              },
+              {
+                "name": "Suplr_Prvdr_St1",
+                "label": "Supplier Provider Street 1",
+                "description": "The first line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_St2",
+                "label": "Supplier Provider Street 2",
+                "description": "The second line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_City",
+                "label": "Supplier Provider City",
+                "description": "The city where the supplier is located, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_State_Abrvtn",
+                "label": "Supplier Provider State",
+                "description": "The state where the supplier is located, as reported in NPPES. The fifty U.S. states and the District of Columbia are reported by the state postal abbreviation. The following values are used for other areas:\n\n'XX' = 'Unknown', 'AA' = 'Armed Forces Central/South America', 'AE' = 'Armed Forces Europe', 'AP' = 'Armed Forces Pacific'\n'AS' = 'American Samoa', 'GU' = 'Guam', 'MP' = 'North Mariana Islands', 'PR' = 'Puerto Rico', 'VI' = 'Virgin Islands'\n'ZZ' = 'Foreign Country'"
+              },
+              {
+                "name": "Suplr_Prvdr_State_FIPS",
+                "label": "Supplier Provider State FIPS Code",
+                "description": "FIPS code for suppliers state."
+              },
+              {
+                "name": "Suplr_Prvdr_Zip5",
+                "label": "Supplier Provider ZIP",
+                "description": "The supplier\u2019s ZIP code, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_CAT",
+                "label": "Supplier Provider RUCA Category",
+                "description": "Urban-rural designation based on RUCA codes."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA",
+                "label": "Supplier Provider RUCA",
+                "description": "Rural-Urban Commuting Area Codes (RUCAs), are a Census tract-based classification scheme that utilizes the standard Bureau of Census Urbanized Area and Urban Cluster definitions in combination with work commuting information to characterize all of the nation's Census tracts regarding their rural and urban status and relationships. The supplier ZIP code was cross walked to the United States Department of Agriculture (USDA) 2010 Rural-Urban Commuting Area Codes (https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes\u2026)."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_Desc",
+                "label": "Supplier Provider RUCA Description",
+                "description": "Description of Rural-Urban Commuting Area (RUCA) Code"
+              },
+              {
+                "name": "Suplr_Prvdr_Cntry",
+                "label": "Supplier Provider Country",
+                "description": "The country where the supplier is located, as reported in NPPES. The country code will be \u2018US\u2019 for any state or U.S. possession."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Cd",
+                "label": "Supplier Provider Specialty Code",
+                "description": "Derived from the Medicare provider/supplier specialty code reported on all of the NPI's Part B non-institutional claims (DMEPOS &amp; non-DMEPOS). For suppliers that have more than one Medicare specialty code reported on their claims, the Medicare specialty code associated with the largest number of services was used. Where a prescriber's NPI did not have associated Part B claims, the taxonomy code associated with the NPI in NPPES was mapped to a Medicare specialty code using an external crosswalk published here: https://data.cms.gov/beta/provider-characteristics/medicare-provider-su\u2026. For any taxonomy codes that could not be mapped to a Medicare specialty code, the taxonomy classification description was used."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Desc",
+                "label": "Supplier Provider Specialty Description",
+                "description": "Description for Rfrg_Prvdr_Spclty_Cd."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Srce",
+                "label": "Supplier Provider Specialty Source",
+                "description": "A variable that indicates the source of the supplier Specialty.  The values are claims-specialty or NPPES-specialty"
+              },
+              {
+                "name": "RBCS_Lvl",
+                "label": "RBCS Level",
+                "description": "High level grouping of the Restructured BETOS Classification System (RBCS) identifier into three groups including Durable Medical Equipment, Prosthetic and Orthotic Devices, and Drugs and Nutritional Products."
+              },
+              {
+                "name": "RBCS_Id",
+                "label": "RBCS ID",
+                "description": "RBCS identifier which is comprised of 6 characters. The first character identifies the category; the second character identifies the subcategory; the third, fourth, and fifth characters identify the family, and the sixth character identifies whether the service is a major procedure."
+              },
+              {
+                "name": "RBCS_Desc",
+                "label": "RBCS Description",
+                "description": "A concatenation of the RBCS category and RBCS subcategory description."
+              },
+              {
+                "name": "HCPCS_CD",
+                "label": "HCPCS Code",
+                "description": "HCPCS code for the specific product or service furnished by the DMEPOS supplier. Beginning with calendar year 2015 data, oral cancer drugs billed by providers using the national drug code (NDC) and previously identified with HCPCS codes beginning with \u2018WW\u2019 have been re-classified to the appropriate corresponding HCPCS code beginning with \u2018J\u2019. For additional information on HCPCS codes, please visit: https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets/Alpha-Numeric-\u2026."
+              },
+              {
+                "name": "HCPCS_Desc",
+                "label": "HCPCS Description",
+                "description": "Description of the HCPCS code for the specific product or service furnished by the DMEPOS supplier."
+              },
+              {
+                "name": "Suplr_Rentl_Ind",
+                "label": "Supplier Rental Indicator",
+                "description": "Identifies whether the DMEPOS product/service submitted on the supplier's claim is rental or non-rental. A value of \u2018Y\u2019 indicates rental. A value of \u2018N\u2019 indicates non-rental. The indicator is derived from either the first or second HCPCS modifier on the supplier\u2019s claim line item having a value of \u2018RR\u2019."
+              },
+              {
+                "name": "Tot_Suplr_Benes",
+                "label": "Number of Supplier Beneficiaries",
+                "description": "Number of beneficiaries associated with the supplier DMEPOS products/services ordered by the supplier. Beneficiary counts fewer than 11 have been suppressed to protect the privacy of Medicare beneficiaries."
+              },
+              {
+                "name": "Tot_Suplr_Clms",
+                "label": "Number of Supplier Claims",
+                "description": "Number of DMEPOS claims submitted by the supplier, reflecting products/services ordered by the supplier. Aggregated records based on Tot_Suplr_Clms fewer than 11 are not included in the data file."
+              },
+              {
+                "name": "Tot_Suplr_Srvcs",
+                "label": "Number of Supplier Services",
+                "description": "Number of DMEPOS products/services rendered by the supplier; note that the metrics used to count the number provided can vary from service to service."
+              },
+              {
+                "name": "Avg_Suplr_Sbmtd_Chrg",
+                "label": "Average Supplier Submitted Charges",
+                "description": "Average of the charges that suppliers submit for DMEPOS products/services. Total submitted charges can be calculated by multiplying the Avg_Suplr_Sbmtd_Chrg byTot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Alowd_Amt",
+                "label": "Average Supplier Medicare Allowed Amount",
+                "description": "Average Medicare allowed amounts for the DMEPOS product/service rendered by suppliers. Medicare allowed amounts includes the amount Medicare pays, the deductible and coinsurance amounts that the beneficiary is responsible for paying, and any amounts that a third party is responsible for paying. Total Medicare allowed amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Alowd_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Pymt_Amt",
+                "label": "Average Supplier Medicare Payment Amount",
+                "description": "Average amount that Medicare paid suppliers after deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service. Total Medicare payment amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Pymt_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Stdzd_Amt",
+                "label": "Average Supplier Medicare Standard Payment Amount",
+                "description": "Average amount that Medicare paid after beneficiary deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service and after standardization of the Medicare payment has been applied. Standardization removes geographic differences in payment rates for individual product/services and makes Medicare payments across geographic areas comparable. Note: This variable is available starting with the calendar year 2014 data."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service : 2014-03-26",
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2014-01-01",
+        "endDate": "2014-12-31"
+      }
+    ],
+    "modified": "2025-03-26",
+    "license": null,
+    "description": "The Medicare Durable Medical Equipment, Devices & Supplies by Supplier and Service dataset contains information on usage, payments and submitted charges organized by supplier National Provider Identifier (NPI), Healthcare Common Procedure Coding System (HCPCS) code, and supplier rental indicator.",
+    "landingPage": {
+      "@type": "Document",
+      "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service",
+      "accessURL": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-supplier-and-service"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/82e71823-6c88-498d-b156-938e30b03b73/data-viewer",
+    "files": [
+      {
+        "url": "https://data.cms.gov/sites/default/files/2025-11/b60bc67d-2b90-47de-b31e-4e19be887d50/mup_dme_ry25_p05_v20_dy14_suphpr.csv",
+        "license": "https://www.usa.gov/government-works",
+        "api_id": "82e71823-6c88-498d-b156-938e30b03b73",
+        "status": 200,
+        "bytes": "20",
+        "etag": null,
+        "last_modified": "Wed, 12 Nov 2025 12:26:17 GMT",
+        "count": {
+          "found_rows": 613872,
+          "total_rows": 613872
+        },
+        "sample": [
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3806",
+            "HCPCS_Desc": "Wrist hand finger orthosis, includes one or more nontorsion joint(s), turnbuckles, elastic bands/springs, may include soft interface material, straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "15",
+            "Tot_Suplr_Clms": "17",
+            "Tot_Suplr_Srvcs": "17",
+            "Avg_Suplr_Sbmtd_Chrg": "68.823529412",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "68.823529412",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "48.572352941",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "301.51352941"
+          },
+          {
+            "Suplr_NPI": "1003000399",
+            "Suplr_Prvdr_Last_Name_Org": "Reconstructive Hand To Shoulder Of Indiana, Llc",
+            "Suplr_Prvdr_First_Name": "",
+            "Suplr_Prvdr_MI": "",
+            "Suplr_Prvdr_Crdntls": "",
+            "Suplr_Prvdr_Ent_Cd": "O",
+            "Suplr_Prvdr_St1": "13431 Old Meridian Street",
+            "Suplr_Prvdr_St2": "Suite 225",
+            "Suplr_Prvdr_City": "Carmel",
+            "Suplr_Prvdr_State_Abrvtn": "IN",
+            "Suplr_Prvdr_State_FIPS": "18",
+            "Suplr_Prvdr_Zip5": "46032",
+            "Suplr_Prvdr_RUCA_Cat": "Urban",
+            "Suplr_Prvdr_RUCA": "1",
+            "Suplr_Prvdr_RUCA_Desc": "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Suplr_Prvdr_Cntry": "US",
+            "Suplr_Prvdr_Spclty_Cd": "02",
+            "Suplr_Prvdr_Spclty_Desc": "General Surgery",
+            "Suplr_Prvdr_Spclty_Srce": "Claim-Specialty",
+            "RBCS_Lvl": "Orthotic Devices",
+            "RBCS_Id": "DF000N",
+            "RBCS_Desc": "DME-Orthotic Devices",
+            "HCPCS_Cd": "L3808",
+            "HCPCS_Desc": "Wrist hand finger orthosis, rigid without joints, may include soft interface material; straps, custom fabricated, includes fitting and adjustment",
+            "Suplr_Rentl_Ind": "N",
+            "Tot_Suplr_Benes": "50",
+            "Tot_Suplr_Clms": "55",
+            "Tot_Suplr_Srvcs": "57",
+            "Avg_Suplr_Sbmtd_Chrg": "265.78947368",
+            "Avg_Suplr_Mdcr_Alowd_Amt": "265.78947368",
+            "Avg_Suplr_Mdcr_Pymt_Amt": "207.45438596",
+            "Avg_Suplr_Mdcr_Stdzd_Amt": "247.8754386"
+          }
+        ],
+        "dictionary": {
+          "identifier": "a73de283-60c2-49da-a0c8-c2a0fe41bf57",
+          "data": {
+            "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service Data Dictionary",
+            "fields": [
+              {
+                "name": "Suplr_NPI",
+                "label": "Supplier NPI",
+                "description": "National Provider Identifier (NPI) for the supplying provider on the DMEPOS claim."
+              },
+              {
+                "name": "Suplr_Prvdr_Last_Name_Org",
+                "label": "Supplier Provider Last Name / Organization Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s last name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this is the organization name."
+              },
+              {
+                "name": "Suplr_Prvdr_First_Name",
+                "label": "Supplier Provider First Name",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s first name. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_MI",
+                "label": "Supplier Provider Middle Initial",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), this is the supplier\u2019s middle initial. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Crdntls",
+                "label": "Supplier Credentials",
+                "description": "When the supplier is registered in NPPES as an individual (entity type code=\u2019I\u2019), these are the supplier\u2019s credentials. When the supplier is registered as an organization (entity type code = \u2018O\u2019), this will be blank."
+              },
+              {
+                "name": "Suplr_Prvdr_Ent_Cd",
+                "label": "Supplier Entity Code",
+                "description": "Type of entity reported in NPPES. An entity code of \u2018I\u2019 identifies suppliers registered as individuals and an entity type code of \u2018O\u2019 identifies suppliers registered as organizations."
+              },
+              {
+                "name": "Suplr_Prvdr_St1",
+                "label": "Supplier Provider Street 1",
+                "description": "The first line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_St2",
+                "label": "Supplier Provider Street 2",
+                "description": "The second line of the supplier\u2019s street address, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_City",
+                "label": "Supplier Provider City",
+                "description": "The city where the supplier is located, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_State_Abrvtn",
+                "label": "Supplier Provider State",
+                "description": "The state where the supplier is located, as reported in NPPES. The fifty U.S. states and the District of Columbia are reported by the state postal abbreviation. The following values are used for other areas:\n\n'XX' = 'Unknown', 'AA' = 'Armed Forces Central/South America', 'AE' = 'Armed Forces Europe', 'AP' = 'Armed Forces Pacific'\n'AS' = 'American Samoa', 'GU' = 'Guam', 'MP' = 'North Mariana Islands', 'PR' = 'Puerto Rico', 'VI' = 'Virgin Islands'\n'ZZ' = 'Foreign Country'"
+              },
+              {
+                "name": "Suplr_Prvdr_State_FIPS",
+                "label": "Supplier Provider State FIPS Code",
+                "description": "FIPS code for suppliers state."
+              },
+              {
+                "name": "Suplr_Prvdr_Zip5",
+                "label": "Supplier Provider ZIP",
+                "description": "The supplier\u2019s ZIP code, as reported in NPPES."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_CAT",
+                "label": "Supplier Provider RUCA Category",
+                "description": "Urban-rural designation based on RUCA codes."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA",
+                "label": "Supplier Provider RUCA",
+                "description": "Rural-Urban Commuting Area Codes (RUCAs), are a Census tract-based classification scheme that utilizes the standard Bureau of Census Urbanized Area and Urban Cluster definitions in combination with work commuting information to characterize all of the nation's Census tracts regarding their rural and urban status and relationships. The supplier ZIP code was cross walked to the United States Department of Agriculture (USDA) 2010 Rural-Urban Commuting Area Codes (https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes\u2026)."
+              },
+              {
+                "name": "Suplr_Prvdr_RUCA_Desc",
+                "label": "Supplier Provider RUCA Description",
+                "description": "Description of Rural-Urban Commuting Area (RUCA) Code"
+              },
+              {
+                "name": "Suplr_Prvdr_Cntry",
+                "label": "Supplier Provider Country",
+                "description": "The country where the supplier is located, as reported in NPPES. The country code will be \u2018US\u2019 for any state or U.S. possession."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Cd",
+                "label": "Supplier Provider Specialty Code",
+                "description": "Derived from the Medicare provider/supplier specialty code reported on all of the NPI's Part B non-institutional claims (DMEPOS &amp; non-DMEPOS). For suppliers that have more than one Medicare specialty code reported on their claims, the Medicare specialty code associated with the largest number of services was used. Where a prescriber's NPI did not have associated Part B claims, the taxonomy code associated with the NPI in NPPES was mapped to a Medicare specialty code using an external crosswalk published here: https://data.cms.gov/beta/provider-characteristics/medicare-provider-su\u2026. For any taxonomy codes that could not be mapped to a Medicare specialty code, the taxonomy classification description was used."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Desc",
+                "label": "Supplier Provider Specialty Description",
+                "description": "Description for Rfrg_Prvdr_Spclty_Cd."
+              },
+              {
+                "name": "Suplr_Prvdr_Spclty_Srce",
+                "label": "Supplier Provider Specialty Source",
+                "description": "A variable that indicates the source of the supplier Specialty.  The values are claims-specialty or NPPES-specialty"
+              },
+              {
+                "name": "RBCS_Lvl",
+                "label": "RBCS Level",
+                "description": "High level grouping of the Restructured BETOS Classification System (RBCS) identifier into three groups including Durable Medical Equipment, Prosthetic and Orthotic Devices, and Drugs and Nutritional Products."
+              },
+              {
+                "name": "RBCS_Id",
+                "label": "RBCS ID",
+                "description": "RBCS identifier which is comprised of 6 characters. The first character identifies the category; the second character identifies the subcategory; the third, fourth, and fifth characters identify the family, and the sixth character identifies whether the service is a major procedure."
+              },
+              {
+                "name": "RBCS_Desc",
+                "label": "RBCS Description",
+                "description": "A concatenation of the RBCS category and RBCS subcategory description."
+              },
+              {
+                "name": "HCPCS_CD",
+                "label": "HCPCS Code",
+                "description": "HCPCS code for the specific product or service furnished by the DMEPOS supplier. Beginning with calendar year 2015 data, oral cancer drugs billed by providers using the national drug code (NDC) and previously identified with HCPCS codes beginning with \u2018WW\u2019 have been re-classified to the appropriate corresponding HCPCS code beginning with \u2018J\u2019. For additional information on HCPCS codes, please visit: https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets/Alpha-Numeric-\u2026."
+              },
+              {
+                "name": "HCPCS_Desc",
+                "label": "HCPCS Description",
+                "description": "Description of the HCPCS code for the specific product or service furnished by the DMEPOS supplier."
+              },
+              {
+                "name": "Suplr_Rentl_Ind",
+                "label": "Supplier Rental Indicator",
+                "description": "Identifies whether the DMEPOS product/service submitted on the supplier's claim is rental or non-rental. A value of \u2018Y\u2019 indicates rental. A value of \u2018N\u2019 indicates non-rental. The indicator is derived from either the first or second HCPCS modifier on the supplier\u2019s claim line item having a value of \u2018RR\u2019."
+              },
+              {
+                "name": "Tot_Suplr_Benes",
+                "label": "Number of Supplier Beneficiaries",
+                "description": "Number of beneficiaries associated with the supplier DMEPOS products/services ordered by the supplier. Beneficiary counts fewer than 11 have been suppressed to protect the privacy of Medicare beneficiaries."
+              },
+              {
+                "name": "Tot_Suplr_Clms",
+                "label": "Number of Supplier Claims",
+                "description": "Number of DMEPOS claims submitted by the supplier, reflecting products/services ordered by the supplier. Aggregated records based on Tot_Suplr_Clms fewer than 11 are not included in the data file."
+              },
+              {
+                "name": "Tot_Suplr_Srvcs",
+                "label": "Number of Supplier Services",
+                "description": "Number of DMEPOS products/services rendered by the supplier; note that the metrics used to count the number provided can vary from service to service."
+              },
+              {
+                "name": "Avg_Suplr_Sbmtd_Chrg",
+                "label": "Average Supplier Submitted Charges",
+                "description": "Average of the charges that suppliers submit for DMEPOS products/services. Total submitted charges can be calculated by multiplying the Avg_Suplr_Sbmtd_Chrg byTot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Alowd_Amt",
+                "label": "Average Supplier Medicare Allowed Amount",
+                "description": "Average Medicare allowed amounts for the DMEPOS product/service rendered by suppliers. Medicare allowed amounts includes the amount Medicare pays, the deductible and coinsurance amounts that the beneficiary is responsible for paying, and any amounts that a third party is responsible for paying. Total Medicare allowed amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Alowd_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Pymt_Amt",
+                "label": "Average Supplier Medicare Payment Amount",
+                "description": "Average amount that Medicare paid suppliers after deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service. Total Medicare payment amounts can be calculated by multiplying the Avg_Suplr_Mdcr_Pymt_Amt by Tot_Suplr_Srvcs."
+              },
+              {
+                "name": "Avg_Suplr_Mdcr_Stdzd_Amt",
+                "label": "Average Supplier Medicare Standard Payment Amount",
+                "description": "Average amount that Medicare paid after beneficiary deductible and coinsurance amounts have been deducted for the line item DMEPOS product/service and after standardization of the Medicare payment has been applied. Standardization removes geographic differences in payment rates for individual product/services and makes Medicare payments across geographic areas comparable. Note: This variable is available starting with the calendar year 2014 data."
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
